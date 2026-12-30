@@ -1,0 +1,737 @@
+{
+  "schema_version": "hrc_processed_v1.0",
+  "generated_at_utc": "2026-12-27T04:25:08.325130+00:00",
+  "provenance": "100% live-measured from full processed open-source HRC corpora (zero synthetic numbers).",
+  "physical_sovereignty_1khz_kuka": {
+    "n_windows": 14543,
+    "by_joint_dtau_dt_cls_over_ctc": {
+      "J1": 2.144,
+      "J2": 2.525,
+      "J4": 2.257
+    },
+    "j2_cls_peak_tau_mean_Nm": 3.901,
+    "j2_ctc_peak_tau_mean_Nm": 6.823,
+    "j2_cls_dtau_dt_mean_Nms": 1242.6,
+    "j2_ctc_dtau_dt_mean_Nms": 492.1,
+    "l2_cls_fft_hf30_mean": 0.1942,
+    "l2_ctc_fft_hf30_mean": 0.0095,
+    "dataset_alignment_bias": {
+      "cls_raw_peak_dt_ms": {
+        "n": 6960,
+        "mean": 272.1,
+        "std": 67.2,
+        "p05": 251.0,
+        "p50": 264.0,
+        "p95": 292.0,
+        "min": 1.0,
+        "max": 1021.0
+      },
+      "ctc_raw_peak_dt_ms": {
+        "n": 7583,
+        "mean": 568.2,
+        "std": 281.5,
+        "p05": 60.0,
+        "p50": 577.0,
+        "p95": 992.0,
+        "min": 1.0,
+        "max": 1023.0
+      },
+      "sym_aligned_288ms_peak_idx_auroc": 0.5084,
+      "causal_trigger_rule": "d5(t) > max(1.0 Nm, mu5[5:32] + 6*sd5[5:32]), strictly zero lookahead",
+      "causal_trigger_hit_rate_cls": 0.9747,
+      "causal_trigger_hit_rate_ctc": 0.5142,
+      "causal_triggered_cls_t0_ms": {
+        "n": 6784,
+        "mean": 262.0,
+        "std": 37.2,
+        "p05": 246.0,
+        "p50": 259.0,
+        "p95": 280.0,
+        "min": 36.0,
+        "max": 970.0
+      },
+      "causal_triggered_ctc_t0_ms": {
+        "n": 3899,
+        "mean": 502.1,
+        "std": 198.2,
+        "p05": 213.0,
+        "p50": 474.0,
+        "p95": 884.0,
+        "min": 32.0,
+        "max": 1023.0
+      },
+      "causal_cls_event_capture_by_horizon": {
+        "+10ms": 0.8264,
+        "+20ms": 0.9391,
+        "+50ms": 0.9632,
+        "+100ms": 0.9661,
+        "+250ms": 0.9694
+      },
+      "causal_triggered_50ms_peak_idx_auroc": 0.5695,
+      "finding": "Raw cls windows cluster peak slope at 250-291ms while ctc spans 59-991ms. Symmetric jittered centering neutralizes peak-index AUROC to ~0.50; strictly causal zero-lookahead trigger captures 96.3% of collisions within +50ms."
+    }
+  },
+  "shared_space_proxemics_thor_magni": {
+    "n_sessions": 52,
+    "total_100hz_frames": 1266060,
+    "hr_min_dist_mean_m": 1.127,
+    "hr_min_dist_p05_m": 0.688,
+    "hh_min_dist_mean_m": 0.794,
+    "hh_min_dist_p05_m": 0.175,
+    "robot_buffer_premium_m": 0.3331,
+    "leader_follower_coupling": {
+      "n_leader_follower_pairs": 24,
+      "speed_pearson_r": {
+        "n": 24,
+        "mean": 0.8569,
+        "std": 0.0578,
+        "p05": 0.7955,
+        "p50": 0.8757,
+        "p95": 0.9036,
+        "min": 0.6358,
+        "max": 0.9306
+      },
+      "abs_speed_diff_m_s": {
+        "n": 24,
+        "mean": 0.1721,
+        "std": 0.0265,
+        "p05": 0.1323,
+        "p50": 0.178,
+        "p95": 0.2145,
+        "min": 0.1083,
+        "max": 0.2169
+      },
+      "partner_dist_m": {
+        "n": 24,
+        "mean": 1.2771,
+        "std": 0.1285,
+        "p05": 1.0758,
+        "p50": 1.2774,
+        "p95": 1.432,
+        "min": 1.0413,
+        "max": 1.5599
+      },
+      "leader_mean_m_s": 0.8936,
+      "follower_mean_m_s": 0.8944
+    },
+    "gaze_windows": {
+      "embedded_movement_counts_20hz": {
+        "N/A": 243088,
+        "Fixation": 184038,
+        "Saccade": 37726,
+        "EyesNotFound": 30665,
+        "Unclassified": 10951
+      },
+      "head_aligned_to_robot_25deg_frames": 29665,
+      "head_aversion_gt45deg_frames": 164775,
+      "fixation_near_robot_frac": 0.8282,
+      "total_et_frames_near_robot_20hz": 37730
+    },
+    "speed_by_role_m_s": {
+      "Carried": 0.361,
+      "Carrier- Large Object Follower": 0.842,
+      "Carrier- Large Object Leader": 0.829,
+      "Carrier-Box": 1.297,
+      "Carrier-Bucket": 1.311,
+      "Differential-Autonomous HRI Multimodal": 0.13,
+      "Differential-Autonomous HRI Verbal*": 0.14,
+      "Differential-Teleoperated": 0.233,
+      "Obstacle": 0.008,
+      "Omnidirectional-Teleoperated": 0.188,
+      "Visitors-Alone": 0.974,
+      "Visitors-Alone HRI": 0.689,
+      "Visitors-Group 2": 0.915,
+      "Visitors-Group 3": 0.933
+    }
+  },
+  "handover_wrench_and_occlusion_kth_rpl": {
+    "n_handovers": 1349,
+    "by_setting": {
+      "Setting1_Normal_0p8kg": {
+        "n_handovers": 459,
+        "duration_s": {
+          "n": 459,
+          "mean": 6.675,
+          "std": 0.0,
+          "p05": 6.675,
+          "p50": 6.675,
+          "p95": 6.675,
+          "min": 6.675,
+          "max": 6.675
+        },
+        "peak_F_inter_N": {
+          "n": 459,
+          "mean": 5.543,
+          "std": 0.491,
+          "p05": 4.783,
+          "p50": 5.559,
+          "p95": 6.369,
+          "min": 4.492,
+          "max": 7.493
+        },
+        "p95_F_inter_N": {
+          "n": 459,
+          "mean": 4.741,
+          "std": 0.253,
+          "p05": 4.32,
+          "p50": 4.775,
+          "p95": 5.116,
+          "min": 4.138,
+          "max": 5.389
+        },
+        "peak_T_inter_Nm": {
+          "n": 459,
+          "mean": 0.2277,
+          "std": 0.0272,
+          "p05": 0.1898,
+          "p50": 0.2228,
+          "p95": 0.2765,
+          "min": 0.1697,
+          "max": 0.3368
+        },
+        "peak_F_giver_N": {
+          "n": 459,
+          "mean": 26.418,
+          "std": 6.59,
+          "p05": 18.848,
+          "p50": 24.655,
+          "p95": 39.917,
+          "min": 12.924,
+          "max": 55.58
+        },
+        "peak_F_taker_N": {
+          "n": 459,
+          "mean": 27.04,
+          "std": 6.722,
+          "p05": 18.944,
+          "p50": 25.484,
+          "p95": 40.66,
+          "min": 15.343,
+          "max": 48.276
+        },
+        "impulse_inter_Ns": {
+          "n": 459,
+          "mean": 14.691,
+          "std": 1.482,
+          "p05": 12.048,
+          "p50": 14.893,
+          "p95": 16.868,
+          "min": 10.122,
+          "max": 18.202
+        },
+        "torque_tail_mean_Nm": {
+          "n": 459,
+          "mean": 0.1539,
+          "std": 0.0206,
+          "p05": 0.1165,
+          "p50": 0.1552,
+          "p95": 0.1814,
+          "min": 0.0507,
+          "max": 0.2611
+        }
+      },
+      "Setting2_Heavy_1p8kg": {
+        "n_handovers": 438,
+        "duration_s": {
+          "n": 438,
+          "mean": 6.675,
+          "std": 0.0,
+          "p05": 6.675,
+          "p50": 6.675,
+          "p95": 6.675,
+          "min": 6.675,
+          "max": 6.675
+        },
+        "peak_F_inter_N": {
+          "n": 438,
+          "mean": 10.831,
+          "std": 0.663,
+          "p05": 10.029,
+          "p50": 10.647,
+          "p95": 12.258,
+          "min": 9.664,
+          "max": 13.186
+        },
+        "p95_F_inter_N": {
+          "n": 438,
+          "mean": 9.688,
+          "std": 0.249,
+          "p05": 9.332,
+          "p50": 9.666,
+          "p95": 10.112,
+          "min": 9.08,
+          "max": 10.606
+        },
+        "peak_T_inter_Nm": {
+          "n": 438,
+          "mean": 0.428,
+          "std": 0.0529,
+          "p05": 0.3697,
+          "p50": 0.4181,
+          "p95": 0.5326,
+          "min": 0.3246,
+          "max": 0.8484
+        },
+        "peak_F_giver_N": {
+          "n": 438,
+          "mean": 37.423,
+          "std": 4.219,
+          "p05": 31.591,
+          "p50": 37.026,
+          "p95": 44.995,
+          "min": 27.1,
+          "max": 54.08
+        },
+        "peak_F_taker_N": {
+          "n": 438,
+          "mean": 35.507,
+          "std": 4.263,
+          "p05": 29.028,
+          "p50": 35.273,
+          "p95": 42.822,
+          "min": 24.27,
+          "max": 49.117
+        },
+        "impulse_inter_Ns": {
+          "n": 438,
+          "mean": 30.891,
+          "std": 2.834,
+          "p05": 26.051,
+          "p50": 31.01,
+          "p95": 35.198,
+          "min": 23.09,
+          "max": 38.043
+        },
+        "torque_tail_mean_Nm": {
+          "n": 438,
+          "mean": 0.2953,
+          "std": 0.0356,
+          "p05": 0.2495,
+          "p50": 0.2917,
+          "p95": 0.3597,
+          "min": 0.1495,
+          "max": 0.4297
+        }
+      },
+      "Setting3_VisionImpaired_0p8kg": {
+        "n_handovers": 452,
+        "duration_s": {
+          "n": 452,
+          "mean": 6.675,
+          "std": 0.0,
+          "p05": 6.675,
+          "p50": 6.675,
+          "p95": 6.675,
+          "min": 6.675,
+          "max": 6.675
+        },
+        "peak_F_inter_N": {
+          "n": 452,
+          "mean": 5.481,
+          "std": 0.661,
+          "p05": 4.625,
+          "p50": 5.312,
+          "p95": 6.691,
+          "min": 4.279,
+          "max": 7.67
+        },
+        "p95_F_inter_N": {
+          "n": 452,
+          "mean": 4.645,
+          "std": 0.438,
+          "p05": 4.165,
+          "p50": 4.45,
+          "p95": 5.466,
+          "min": 4.008,
+          "max": 5.78
+        },
+        "peak_T_inter_Nm": {
+          "n": 452,
+          "mean": 0.248,
+          "std": 0.0404,
+          "p05": 0.1957,
+          "p50": 0.2406,
+          "p95": 0.3198,
+          "min": 0.1776,
+          "max": 0.4178
+        },
+        "peak_F_giver_N": {
+          "n": 452,
+          "mean": 24.49,
+          "std": 4.439,
+          "p05": 18.422,
+          "p50": 23.788,
+          "p95": 32.648,
+          "min": 14.916,
+          "max": 44.541
+        },
+        "peak_F_taker_N": {
+          "n": 452,
+          "mean": 23.634,
+          "std": 4.593,
+          "p05": 16.892,
+          "p50": 23.006,
+          "p95": 32.594,
+          "min": 13.131,
+          "max": 38.394
+        },
+        "impulse_inter_Ns": {
+          "n": 452,
+          "mean": 14.398,
+          "std": 1.156,
+          "p05": 12.534,
+          "p50": 14.364,
+          "p95": 16.278,
+          "min": 10.867,
+          "max": 17.226
+        },
+        "torque_tail_mean_Nm": {
+          "n": 452,
+          "mean": 0.1604,
+          "std": 0.025,
+          "p05": 0.1112,
+          "p50": 0.1664,
+          "p95": 0.1896,
+          "min": 0.0797,
+          "max": 0.2974
+        }
+      }
+    },
+    "occlusion_vs_normal_shift": {
+      "interaction_F_peak_p95_pct_change": 5.06,
+      "interaction_T_peak_mean_pct_change": 8.92,
+      "torque_tail_mean_pct_change": 4.22,
+      "giver_grip_peak_mean_pct_change": -7.3,
+      "taker_grip_peak_mean_pct_change": -12.6,
+      "duration_mean_pct_change": 0.0
+    }
+  },
+  "industrial_franka_and_workstation_comfi": {
+    "n_force_tables": 720,
+    "n_franka_logs": 51,
+    "workstation_F_p95_mean_N": 115.63,
+    "workstation_T_p95_mean_Nm": 16.013,
+    "franka_tau_l2_mean_Nm": 23.78,
+    "franka_tau_l2_p95_mean_Nm": 30.35
+  },
+  "interpersonal_clearance_dynamic_handover": {
+    "n_episodes": 1000,
+    "min_centroid_dist_mean_m": 0.889,
+    "min_joint_clearance_mean_m": 0.065,
+    "min_joint_clearance_p05_m": 0.017,
+    "transfer_phase_frac_mean": 0.59
+  },
+  "load_posture_compensation_force_3dv": {
+    "n_episodes": 398,
+    "by_load_tier": {
+      "light_0_5kg": {
+        "n_episodes": 154,
+        "trunk_flex_p95_rad": {
+          "n": 154,
+          "mean": 0.4081,
+          "std": 0.1148,
+          "p05": 0.2682,
+          "p50": 0.3942,
+          "p95": 0.6169,
+          "min": 0.2057,
+          "max": 0.8152
+        },
+        "leg_flex_mean_rad": {
+          "n": 154,
+          "mean": 0.4471,
+          "std": 0.1088,
+          "p05": 0.2935,
+          "p50": 0.4371,
+          "p95": 0.6337,
+          "min": 0.2095,
+          "max": 0.6982
+        },
+        "pelvis_speed_mean_m_s": {
+          "n": 154,
+          "mean": 0.2355,
+          "std": 0.0717,
+          "p05": 0.1349,
+          "p50": 0.2475,
+          "p95": 0.3512,
+          "min": 0.1128,
+          "max": 0.4083
+        },
+        "body_ang_vel_mean_rad_s": {
+          "n": 154,
+          "mean": 4.1479,
+          "std": 0.9887,
+          "p05": 3.1013,
+          "p50": 3.8664,
+          "p95": 6.1378,
+          "min": 2.8739,
+          "max": 7.4498
+        },
+        "obj_path_len_m": {
+          "n": 154,
+          "mean": 6.228,
+          "std": 6.28,
+          "p05": 1.245,
+          "p50": 4.396,
+          "p95": 24.822,
+          "min": 0.0,
+          "max": 28.33
+        }
+      },
+      "medium_10_15kg": {
+        "n_episodes": 119,
+        "trunk_flex_p95_rad": {
+          "n": 119,
+          "mean": 0.4142,
+          "std": 0.1136,
+          "p05": 0.2658,
+          "p50": 0.3965,
+          "p95": 0.6111,
+          "min": 0.2417,
+          "max": 0.8478
+        },
+        "leg_flex_mean_rad": {
+          "n": 119,
+          "mean": 0.5111,
+          "std": 0.174,
+          "p05": 0.2836,
+          "p50": 0.4846,
+          "p95": 0.7798,
+          "min": 0.2648,
+          "max": 0.8854
+        },
+        "pelvis_speed_mean_m_s": {
+          "n": 119,
+          "mean": 0.2231,
+          "std": 0.0694,
+          "p05": 0.1312,
+          "p50": 0.2352,
+          "p95": 0.3249,
+          "min": 0.1114,
+          "max": 0.3659
+        },
+        "body_ang_vel_mean_rad_s": {
+          "n": 119,
+          "mean": 4.2431,
+          "std": 1.1043,
+          "p05": 3.1574,
+          "p50": 3.9832,
+          "p95": 6.6318,
+          "min": 3.012,
+          "max": 7.8902
+        },
+        "obj_path_len_m": {
+          "n": 119,
+          "mean": 6.83,
+          "std": 6.224,
+          "p05": 1.842,
+          "p50": 4.604,
+          "p95": 22.848,
+          "min": 0.41,
+          "max": 24.142
+        }
+      },
+      "heavy_20_30kg": {
+        "n_episodes": 125,
+        "trunk_flex_p95_rad": {
+          "n": 125,
+          "mean": 0.4201,
+          "std": 0.0841,
+          "p05": 0.3298,
+          "p50": 0.406,
+          "p95": 0.5483,
+          "min": 0.3117,
+          "max": 1.084
+        },
+        "leg_flex_mean_rad": {
+          "n": 125,
+          "mean": 0.6168,
+          "std": 0.1323,
+          "p05": 0.4528,
+          "p50": 0.5955,
+          "p95": 0.8403,
+          "min": 0.2571,
+          "max": 1.023
+        },
+        "pelvis_speed_mean_m_s": {
+          "n": 125,
+          "mean": 0.216,
+          "std": 0.0275,
+          "p05": 0.1676,
+          "p50": 0.2189,
+          "p95": 0.2569,
+          "min": 0.1432,
+          "max": 0.3021
+        },
+        "body_ang_vel_mean_rad_s": {
+          "n": 125,
+          "mean": 4.4489,
+          "std": 1.1665,
+          "p05": 3.6165,
+          "p50": 4.2119,
+          "p95": 5.3144,
+          "min": 3.0346,
+          "max": 14.7324
+        },
+        "obj_path_len_m": {
+          "n": 125,
+          "mean": 1.359,
+          "std": 3.045,
+          "p05": 0.045,
+          "p50": 0.233,
+          "p95": 10.219,
+          "min": 0.0,
+          "max": 13.454
+        }
+      }
+    }
+  },
+  "dual_human_role_graph_and_meshes_core4d": {
+    "n_sequences": 1041,
+    "macro_role_counts": {
+      "solo_move1": 295,
+      "dual_carry_move2": 291,
+      "handover_pass": 184,
+      "co_rotate": 82,
+      "partner_join": 72,
+      "partner_leave": 72,
+      "co_raise": 34,
+      "other": 11
+    },
+    "macro_states": [
+      "co_raise",
+      "co_rotate",
+      "dual_carry_move2",
+      "handover_pass",
+      "other",
+      "partner_join",
+      "partner_leave",
+      "solo_move1"
+    ],
+    "macro_transition_probs": [
+      [
+        0.058800000697374344,
+        0.4706000089645386,
+        0.4706000089645386,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.11110000312328339,
+        0.16050000488758087,
+        0.7283999919891357,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0034000000450760126,
+        0.013799999840557575,
+        0.0034000000450760126,
+        0.0034000000450760126,
+        0.0,
+        0.0,
+        0.9758999943733215
+      ],
+      [
+        0.09600000083446503,
+        0.24860000610351562,
+        0.10170000046491623,
+        0.5141000151634216,
+        0.039500001817941666,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.10000000149011612,
+        0.800000011920929,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10000000149011612
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.666700005531311,
+        0.33329999446868896,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3239000141620636,
+        0.6761000156402588,
+        0.0
+      ],
+      [
+        0.01360000018030405,
+        0.010200000368058681,
+        0.6237000226974487,
+        0.31189998984336853,
+        0.0034000000450760126,
+        0.0,
+        0.0,
+        0.037300001829862595
+      ]
+    ],
+    "n_meshes": 57,
+    "mesh_bbox_volume_mean_m3": 0.1429,
+    "mesh_max_extent_mean_m": 0.769
+  },
+  "fragility_hand_speed_spectrum_freetacman": {
+    "n_episodes": 400,
+    "unit_audit_finding": {
+      "meter_and_radian_tasks": [
+        "FragileCup"
+      ],
+      "mm_and_deg_tasks": [
+        "DensePacking",
+        "FeelWeight",
+        "Mount",
+        "PullDrawer",
+        "ScrewInTheBulb",
+        "Slot",
+        "TransferEgg",
+        "UnscrewLightBulb",
+        "UsbPlug"
+      ],
+      "raw_cross_task_speed_ratio_before_fix": 2218.8,
+      "calibrated_cross_task_speed_ratio_after_fix": 2.86
+    },
+    "calibrated_speed_mean_m_s_by_task": {
+      "DensePacking": 0.0964,
+      "FeelWeight": 0.0949,
+      "FragileCup": 0.0615,
+      "Mount": 0.0844,
+      "PullDrawer": 0.0844,
+      "ScrewInTheBulb": 0.1068,
+      "Slot": 0.0933,
+      "TransferEgg": 0.0523,
+      "UnscrewLightBulb": 0.0374,
+      "UsbPlug": 0.0863
+    }
+  },
+  "biosignals_birl_and_fmg": {
+    "birl_trials": 322,
+    "birl_emg_rms_mean": 96.675,
+    "birl_joint_effort_l2_peak_mean_Nm": 29.118,
+    "fmg_trials": 346,
+    "fmg_biaxial_F_peak_mean_N": 52.328,
+    "fmg_manipulator_F_peak_mean_N": 94.95
+  }
+}

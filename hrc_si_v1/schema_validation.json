@@ -1,0 +1,539 @@
+{
+  "schema_version": "hrc_processed_v1.0",
+  "validated_at_utc": "2026-12-27T04:25:08.325102+00:00",
+  "overall_passed": true,
+  "total_tensor_elements_audited": 127435389,
+  "total_nan_count": 0,
+  "total_inf_count": 0,
+  "tensor_checks": [
+    {
+      "module": "kuka_lwr",
+      "tensor": "signals",
+      "shape": [
+        14543,
+        3,
+        1024
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 28.308847,
+      "passed": true
+    },
+    {
+      "module": "kuka_lwr",
+      "tensor": "sym_aligned_buf",
+      "shape": [
+        14543,
+        3,
+        320
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 28.308847,
+      "passed": true
+    },
+    {
+      "module": "kuka_lwr",
+      "tensor": "causal_aligned",
+      "shape": [
+        14543,
+        3,
+        288
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 28.308847,
+      "passed": true
+    },
+    {
+      "module": "kuka_lwr",
+      "tensor": "features",
+      "shape": [
+        14543,
+        38
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 2.6e-05,
+      "max": 9047467.0,
+      "passed": true
+    },
+    {
+      "module": "kuka_lwr",
+      "tensor": "pre_bg_features_40ms",
+      "shape": [
+        14543,
+        38
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 1.6e-05,
+      "max": 2425282.0,
+      "passed": true
+    },
+    {
+      "module": "kth_rpl",
+      "tensor": "wrenches_resampled",
+      "shape": [
+        1349,
+        240,
+        18
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -55.337734,
+      "max": 13.309596,
+      "passed": true
+    },
+    {
+      "module": "kth_rpl",
+      "tensor": "summary_features",
+      "shape": [
+        1349,
+        14
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.015,
+      "max": 802.329712,
+      "passed": true
+    },
+    {
+      "module": "kth_rpl",
+      "tensor": "forecast_X",
+      "shape": [
+        27567,
+        60,
+        12
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -55.231636,
+      "max": 55.579697,
+      "passed": true
+    },
+    {
+      "module": "kth_rpl",
+      "tensor": "forecast_y",
+      "shape": [
+        27567,
+        6
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -27.49551,
+      "max": 32.051552,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "forecast_X",
+      "shape": [
+        34889,
+        20,
+        12
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -5.898682,
+      "max": 14.630375,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "forecast_y",
+      "shape": [
+        34889,
+        6
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -2.142937,
+      "max": 5.010359,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "forecast_1s_X",
+      "shape": [
+        32929,
+        20,
+        14
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -10.0,
+      "max": 14.630375,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "forecast_1s_y",
+      "shape": [
+        32929,
+        6
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -2.142937,
+      "max": 6.149992,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "hr_proxemics_hist",
+      "shape": [
+        50
+      ],
+      "dtype": "int64",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 17910.0,
+      "passed": true
+    },
+    {
+      "module": "thor_magni",
+      "tensor": "hh_proxemics_hist",
+      "shape": [
+        50
+      ],
+      "dtype": "int64",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 31152.0,
+      "passed": true
+    },
+    {
+      "module": "comfi",
+      "tensor": "sensix_forces_resampled",
+      "shape": [
+        720,
+        120,
+        18
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -2285.193604,
+      "max": 428.416412,
+      "passed": true
+    },
+    {
+      "module": "comfi",
+      "tensor": "franka_7dof_resampled",
+      "shape": [
+        51,
+        120,
+        21
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -90.680687,
+      "max": 64.767441,
+      "passed": true
+    },
+    {
+      "module": "dynamic_handover",
+      "tensor": "approach_trajectories",
+      "shape": [
+        1000,
+        120,
+        14
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -1.84442,
+      "max": 3.154008,
+      "passed": true
+    },
+    {
+      "module": "dynamic_handover",
+      "tensor": "forecast_X",
+      "shape": [
+        13183,
+        20,
+        12
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -1.890288,
+      "max": 3.154008,
+      "passed": true
+    },
+    {
+      "module": "dynamic_handover",
+      "tensor": "forecast_y",
+      "shape": [
+        13183,
+        5
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -0.422969,
+      "max": 3.055966,
+      "passed": true
+    },
+    {
+      "module": "force_3dv",
+      "tensor": "compensation_full",
+      "shape": [
+        398,
+        128,
+        24
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -3.564588,
+      "max": 188.427887,
+      "passed": true
+    },
+    {
+      "module": "force_3dv",
+      "tensor": "pose_dynamics_only",
+      "shape": [
+        398,
+        128,
+        20
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -3.560828,
+      "max": 188.427887,
+      "passed": true
+    },
+    {
+      "module": "core4d",
+      "tensor": "macro_trans_probs",
+      "shape": [
+        8,
+        8
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.0,
+      "max": 0.975862,
+      "passed": true
+    },
+    {
+      "module": "core4d",
+      "tensor": "mesh_geometry_features",
+      "shape": [
+        57,
+        6
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": 0.000539,
+      "max": 66.666664,
+      "passed": true
+    },
+    {
+      "module": "freetacman",
+      "tensor": "trajectories_si",
+      "shape": [
+        400,
+        160,
+        13
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -9.448351,
+      "max": 27.150097,
+      "passed": true
+    },
+    {
+      "module": "birl_fmg",
+      "tensor": "birl_emg_wrench",
+      "shape": [
+        322,
+        100,
+        15
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -31.662909,
+      "max": 532.0,
+      "passed": true
+    },
+    {
+      "module": "birl_fmg",
+      "tensor": "fmg_biaxial_stage",
+      "shape": [
+        306,
+        100,
+        34
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -219.726364,
+      "max": 248.570694,
+      "passed": true
+    },
+    {
+      "module": "birl_fmg",
+      "tensor": "fmg_manipulator",
+      "shape": [
+        40,
+        100,
+        19
+      ],
+      "dtype": "float32",
+      "n_nan": 0,
+      "n_inf": 0,
+      "min": -362.11969,
+      "max": 284.026978,
+      "passed": true
+    }
+  ],
+  "count_assertions": [
+    {
+      "check": "thor_magni_sessions == 52",
+      "passed": true,
+      "observed": 52
+    },
+    {
+      "check": "kth_rpl_handovers == 1349",
+      "passed": true,
+      "observed": 1349
+    },
+    {
+      "check": "kuka_lwr_windows == 14543",
+      "passed": true,
+      "observed": 14543
+    },
+    {
+      "check": "comfi_force_tables == 720",
+      "passed": true,
+      "observed": 720
+    },
+    {
+      "check": "comfi_franka_source_files == 54",
+      "passed": true,
+      "observed": 54
+    },
+    {
+      "check": "comfi_franka_nonempty_logs == 51",
+      "passed": true,
+      "observed": 51
+    },
+    {
+      "check": "dynamic_handover_episodes == 1000",
+      "passed": true,
+      "observed": 1000
+    },
+    {
+      "check": "force_3dv_episodes == 398",
+      "passed": true,
+      "observed": 398
+    },
+    {
+      "check": "core4d_sequences == 1041",
+      "passed": true,
+      "observed": 1041
+    },
+    {
+      "check": "core4d_meshes == 57",
+      "passed": true,
+      "observed": 57
+    },
+    {
+      "check": "freetacman_episodes == 400",
+      "passed": true,
+      "observed": 400
+    },
+    {
+      "check": "birl_ipromp_trials == 322",
+      "passed": true,
+      "observed": 322
+    },
+    {
+      "check": "fmg_trials == 346",
+      "passed": true,
+      "observed": 346
+    }
+  ],
+  "unit_assertions": [
+    {
+      "check": "freetacman_fragilecup_detected_meters_radians",
+      "passed": true,
+      "observed": [
+        "FragileCup"
+      ]
+    },
+    {
+      "check": "freetacman_other_9_tasks_detected_mm_deg",
+      "passed": true,
+      "observed": 9
+    },
+    {
+      "check": "freetacman_calibrated_ratio_lt_5x",
+      "passed": true,
+      "observed": 2.86
+    },
+    {
+      "check": "comfi_moments_converted_to_Nm",
+      "passed": true,
+      "observed": 58.477
+    },
+    {
+      "check": "thor_zero_csv_column_mismatches",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "check": "thor_clean_gaze_movement_tokens",
+      "passed": true,
+      "observed": [
+        "N/A",
+        "Fixation",
+        "Saccade",
+        "EyesNotFound",
+        "Unclassified"
+      ]
+    },
+    {
+      "check": "kuka_causal_cls_capture_50ms_ge_95pct",
+      "passed": true,
+      "observed": 0.9632
+    },
+    {
+      "check": "kuka_sym_peak_idx_auroc_neutral",
+      "passed": true,
+      "observed": 0.5084
+    },
+    {
+      "check": "force_3dv_si_pelvis_speed_m_s",
+      "passed": true,
+      "observed": 0.2355
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "schema_version": "hrc_processed_v1.0",
+  "name": "HRC-DataFoundry v1 Processed Corpus",
+  "generated_at_utc": "2026-12-27T04:25:08.325229+00:00",
+  "source_root_readonly": "<DATA_ROOT>/hrc_collaboration_datasets",
+  "processed_root": "<DATA_ROOT>/hrc_processed_v1",
+  "si_units_contract": {
+    "position": "m",
+    "velocity": "m/s",
+    "acceleration": "m/s^2",
+    "jerk": "m/s^3",
+    "angle": "rad",
+    "angular_velocity": "rad/s",
+    "force": "N",
+    "torque": "N*m",
+    "torque_rate": "N*m/s",
+    "torque_accel": "N*m/s^2",
+    "impulse": "N*m*s",
+    "time": "s",
+    "frequency": "Hz",
+    "mass": "kg",
+    "volume": "m^3",
+    "area": "m^2"
+  },
+  "total_source_hrc_datasets_indexed": 27,
+  "deep_tensor_datasets_processed": 10,
+  "processed_disk_mb": 436.03,
+  "core_processed_datasets": {
+    "thor_magni_v1_1": {
+      "sessions": 52,
+      "raw_100hz_frames": 1266060,
+      "eyetracking_frames": 5061439,
+      "forecast_windows_300ms": 34889,
+      "tensor_file": "tensors/thor_magni_v1_1.h5",
+      "parquet_file": "parquet/thor_magni_sessions.parquet"
+    },
+    "kth_rpl_handovers": {
+      "handovers": 1349,
+      "sessions": 24,
+      "raw_120hz_frames": 1080549,
+      "forecast_windows_200ms": 27567,
+      "tensor_file": "tensors/kth_rpl_handovers.h5",
+      "parquet_file": "parquet/kth_rpl_handovers.parquet"
+    },
+    "kuka_lwr_collision_vs_contact": {
+      "windows_1khz": 14543,
+      "n_cls": 6960,
+      "n_ctc": 7583,
+      "joints": [
+        1,
+        2,
+        4
+      ],
+      "tensor_file": "tensors/kuka_lwr_1khz.h5",
+      "parquet_file": "parquet/kuka_lwr_features.parquet"
+    },
+    "comfi_industrial_hrc": {
+      "sensix_force_tables": 720,
+      "franka_7dof_logs": 51,
+      "scaled_human_urdfs": 18,
+      "tensor_file": "tensors/comfi_industrial_hrc.h5",
+      "parquet_files": [
+        "parquet/comfi_sensix_forces.parquet",
+        "parquet/comfi_franka_robot.parquet"
+      ]
+    },
+    "dynamic_handover_dataset": {
+      "episodes": 1000,
+      "normal_episodes": 900,
+      "variation_episodes": 100,
+      "total_frames": 129926,
+      "forecast_windows": 13183,
+      "tensor_file": "tensors/dynamic_handover.h5",
+      "parquet_file": "parquet/dynamic_handover.parquet"
+    },
+    "force_dataset_3dv": {
+      "episodes": 398,
+      "total_smplh_frames": 467378,
+      "session_groups": 92,
+      "tensor_file": "tensors/force_3dv.h5",
+      "parquet_file": "parquet/force_3dv.parquet"
+    },
+    "core4d": {
+      "labeled_sequences": 1041,
+      "object_3d_meshes": 57,
+      "tensor_file": "tensors/core4d_graph_and_meshes.npz",
+      "parquet_file": "parquet/core4d_object_meshes.parquet"
+    },
+    "freetacman": {
+      "episodes": 400,
+      "tasks": 10,
+      "total_frames": 123600,
+      "tensor_file": "tensors/freetacman_calibrated.h5",
+      "parquet_file": "parquet/freetacman_calibrated.parquet"
+    },
+    "birl_ipromp_handover": {
+      "trials": 322,
+      "total_rows": 41983,
+      "tensor_file": "tensors/birl_fmg_biosignals.h5",
+      "parquet_file": "parquet/birl_ipromp_emg.parquet"
+    },
+    "phri_force_myography": {
+      "trials": 346,
+      "total_rows": 184333,
+      "tensor_file": "tensors/birl_fmg_biosignals.h5",
+      "parquet_file": "parquet/phri_fmg_trials.parquet"
+    }
+  },
+  "all_27_hrc_corpus_registry": [
+    {
+      "name": "core4d",
+      "category": "A_multi_human_collaboration",
+      "source_url": "https://huggingface.co/datasets/leolyliu/CORE4D",
+      "doi": "",
+      "raw_disk_mb": 106.481,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "harmony4d",
+      "category": "A_multi_human_collaboration",
+      "source_url": "https://huggingface.co/datasets/Voxel51/Harmony4D",
+      "doi": "",
+      "raw_disk_mb": 23.199,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "hoi_m3",
+      "category": "A_multi_human_collaboration",
+      "source_url": "https://huggingface.co/datasets/JuzeZhang/HOI-M3",
+      "doi": "",
+      "raw_disk_mb": 30.482,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "chi3d_tools",
+      "category": "A_multi_human_collaboration",
+      "source_url": "https://ci3d.imar.ro/download",
+      "doi": "",
+      "raw_disk_mb": 42.581,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "mh2ho_sequential_handovers",
+      "category": "A_multi_human_collaboration",
+      "source_url": "https://zenodo.org/records/7895500",
+      "doi": "10.5281/zenodo.7895500",
+      "raw_disk_mb": 0.007,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "kth_rpl_handovers",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://github.com/KTH-RPL/handovers_dataset",
+      "doi": "",
+      "raw_disk_mb": 2664.37,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "comfi_industrial_hrc",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/18163808",
+      "doi": "10.5281/zenodo.18163808",
+      "raw_disk_mb": 1308.025,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "cini_scirobotics2021_signal_timing",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/5235712",
+      "doi": "10.5281/zenodo.5235712",
+      "raw_disk_mb": 386.863,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "kuka_lwr_collision_vs_contact",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/6461868",
+      "doi": "10.5281/zenodo.6461868",
+      "raw_disk_mb": 792.537,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "dynamic_handover_dataset",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://github.com/hyeonseong-kim98/dynamic_handover_dataset",
+      "doi": "",
+      "raw_disk_mb": 642.628,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "force_dataset_3dv",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://github.com/xz6014/FORCE_dataset",
+      "doi": "",
+      "raw_disk_mb": 583.747,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "birl_ipromp_handover",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://github.com/birlrobotics/birl_ipromp_data",
+      "doi": "",
+      "raw_disk_mb": 325.562,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "phri_force_myography",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/6632020",
+      "doi": "10.5281/zenodo.6632020",
+      "raw_disk_mb": 47.91,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "mobile_comanipulation",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/5163197",
+      "doi": "10.5281/zenodo.5163197",
+      "raw_disk_mb": 0.166,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "soft_material_comanipulation",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/6380409",
+      "doi": "10.5281/zenodo.6380409",
+      "raw_disk_mb": 0.087,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "hrc_robot_errors_hrv",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://zenodo.org/records/24245472",
+      "doi": "10.5281/zenodo.24245472",
+      "raw_disk_mb": 0.377,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "handover_sim",
+      "category": "B_hri_handover_comanipulation",
+      "source_url": "https://github.com/NVlabs/handover-sim",
+      "doi": "",
+      "raw_disk_mb": 56.472,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "thor_magni_v1_1",
+      "category": "C_shared_space_social_proxemics",
+      "source_url": "https://zenodo.org/records/10554472",
+      "doi": "10.5281/zenodo.10554472",
+      "raw_disk_mb": 1112.389,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "thor_eyetracking",
+      "category": "C_shared_space_social_proxemics",
+      "source_url": "https://zenodo.org/records/3460326",
+      "doi": "10.5281/zenodo.3460326",
+      "raw_disk_mb": 135.171,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "thor_magni_tools",
+      "category": "C_shared_space_social_proxemics",
+      "source_url": "https://github.com/tmralmeida/thor-magni-tools",
+      "doi": "",
+      "raw_disk_mb": 124.902,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "scand_subset",
+      "category": "C_shared_space_social_proxemics",
+      "source_url": "https://huggingface.co/datasets/franciszzj/SCAND",
+      "doi": "10.18738/T8/0PRYRH",
+      "raw_disk_mb": 33.813,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "musohu_toolkit",
+      "category": "C_shared_space_social_proxemics",
+      "source_url": "https://github.com/RobotiXX/MuSoHu-data-collection",
+      "doi": "",
+      "raw_disk_mb": 81.066,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "freetacman",
+      "category": "D_force_tactile_h2r_demos",
+      "source_url": "https://huggingface.co/datasets/OpenDriveLab/FreeTacMan",
+      "doi": "",
+      "raw_disk_mb": 94.207,
+      "deep_tensor_etl": true
+    },
+    {
+      "name": "manipforce",
+      "category": "D_force_tactile_h2r_demos",
+      "source_url": "https://huggingface.co/datasets/real-stanford/manipforce",
+      "doi": "",
+      "raw_disk_mb": 1.608,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "foar_code",
+      "category": "D_force_tactile_h2r_demos",
+      "source_url": "https://github.com/Alan-Heoooh/FoAR",
+      "doi": "",
+      "raw_disk_mb": 10.079,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "rh20t_api",
+      "category": "D_force_tactile_h2r_demos",
+      "source_url": "https://github.com/rh20t/rh20t_api",
+      "doi": "",
+      "raw_disk_mb": 45.903,
+      "deep_tensor_etl": false
+    },
+    {
+      "name": "agibot_world_code",
+      "category": "D_force_tactile_h2r_demos",
+      "source_url": "https://github.com/OpenDriveLab/AgiBot-World",
+      "doi": "",
+      "raw_disk_mb": 69.48,
+      "deep_tensor_etl": false
+    }
+  ]
+}

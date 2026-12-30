@@ -1,0 +1,5474 @@
+{
+  "schema_version": "hrc_corpus_manifest.v1",
+  "generated_at_utc": "2026-12-26T15:39:29.341348+00:00",
+  "elapsed_s": 52.05,
+  "existing_local_assets": {
+    "assembly_benchmarks_total": {
+      "dir_count": 96,
+      "disk": {
+        "bytes": 447553403055,
+        "mb": 447553.403,
+        "gb": 447.5534,
+        "gib": 416.8166,
+        "files": 55913,
+        "top_exts": [
+          [
+            ".0",
+            33613
+          ],
+          [
+            ".mp4",
+            6496
+          ],
+          [
+            "<none>",
+            5278
+          ],
+          [
+            ".parquet",
+            4302
+          ],
+          [
+            ".lock",
+            1983
+          ],
+          [
+            ".metadata",
+            1983
+          ]
+        ]
+      },
+      "bucket_counts": {
+        "force_or_torque": 6,
+        "tactile": 6,
+        "bimanual": 27,
+        "human_assembly_annotations": 3,
+        "intervention_or_recovery_or_failure": 10,
+        "general_manip_or_single_arm_assembly": 47,
+        "cad_or_planning": 2
+      },
+      "bucket_members": {
+        "force_or_torque": [
+          "extend_msd_connector",
+          "reassemble_lerobot_subset",
+          "reassemble_official_multimodal",
+          "robust_assembly_aklab_one_leg_low",
+          "rpwang_bimanual_insert_force_full",
+          "rpwang_bimanual_insert_force_sample"
+        ],
+        "tactile": [
+          "aloha_tactile_unscrew_official",
+          "contactworld_insertion_peg",
+          "contactworld_insertion_usb",
+          "contactworld_screwing_nut",
+          "robust_assembly_aklab_one_leg_low",
+          "robust_assembly_aklab_preview"
+        ],
+        "bimanual": [
+          "aloha_sim_insertion_human",
+          "aloha_sim_insertion_scripted",
+          "aloha_static_screw_driver_lerobot",
+          "aloha_tactile_unscrew_official",
+          "autobio_screw_loose_mujoco",
+          "autobio_screw_tighten_mujoco",
+          "bimanual_intel_processor_assembly",
+          "bimanual_intel_processor_subtask_annotations",
+          "bimanual_truss_assembly_v1",
+          "cortx_bimanual_sandwich_full",
+          "cortx_bimanual_sandwich_sample",
+          "cylinder_ring_assembly",
+          "dexmg_three_piece_failures",
+          "dexmimicgen_three_piece_assembly",
+          "dexmimicgen_two_arm_threading",
+          "reboot26_m12_fastener_install_full",
+          "reboot26_m12_fastener_install_sample",
+          "reboot26_m12_fastener_remove_full",
+          "reboot26_m12_fastener_remove_sample",
+          "robomimic_tool_hang_real_subset",
+          "robotwin2_demo_clean",
+          "robotwin2_franka_clean",
+          "rpwang_bimanual_insert_force_full",
+          "rpwang_bimanual_insert_force_sample",
+          "trossen_aloha_static_peg_insertion",
+          "trossen_logo_assembly",
+          "trossen_stationary_peg_insertion"
+        ],
+        "human_assembly_annotations": [
+          "assembly101_annotations",
+          "assembly101_labels",
+          "ikea_asm_mirror_annotations"
+        ],
+        "intervention_or_recovery_or_failure": [
+          "dexmg_three_piece_failures",
+          "franka_nut_blind_eval_r1",
+          "franka_nut_calibration_dp_v3",
+          "franka_nut_dagger_dp_v2",
+          "franka_nut_dagger_dp_v2_r2",
+          "franka_nut_rollout_dp_v2",
+          "furniturebench_round_table_intervention",
+          "maniskill_recovery_full",
+          "maniskill_recovery_sample",
+          "peg_insertion_outcome_pair"
+        ],
+        "general_manip_or_single_arm_assembly": [
+          "assembly_peg_insertion_lukasskellijs",
+          "burger_assembly_v1",
+          "davian_bolt_tightening",
+          "droid_1_0_1_manipulation_subset",
+          "droid_1_0_1_sample",
+          "franka_nut_assembly_square_v3",
+          "furniturebench_lerobot_subset",
+          "furniturebench_official",
+          "isaaclab_gear_assembly_teleop",
+          "koch_screwdriver_orange_panel",
+          "lerobot_v3_peg_insertion",
+          "libero_10",
+          "libero_10_official",
+          "libero_90",
+          "libero_90_official",
+          "libero_goal",
+          "libero_goal_official",
+          "libero_object",
+          "libero_object_official",
+          "libero_spatial",
+          "libero_spatial_official",
+          "maniskill_demos",
+          "mimicgen_nut_assembly_d0_224",
+          "mimicgen_nut_ur5e_cross_embodiment",
+          "mimicgen_official",
+          "nut_assembly_square_teleop_v1",
+          "real_assembly_plane_franka",
+          "rlinf_maniskill_peg_joint_vision",
+          "robomimic_square",
+          "robomimic_square_mh_image_lerobot",
+          "robomimic_square_ph_image_lerobot",
+          "robomimic_tool_hang",
+          "robomimic_tool_hang_lerobot",
+          "robomimic_tool_hang_purewater_240",
+          "robomimic_tool_hang_real_full",
+          "saharjrb_assembling_task1",
+          "saharjrb_assembling_task1_rnd",
+          "saharjrb_assembling_task3",
+          "saharjrb_assembling_task3_new",
+          "sam_evt2_connector_insertion",
+          "smolvla_peg_insertion_franka",
+          "so100_screw_lid_v0",
+          "so100_set_screw",
+          "so101_gear_assembly",
+          "ur5e_nut_placement_eef",
+          "ur5e_three_piece_assembly_eef",
+          "water_pump_assembly_v3"
+        ],
+        "cad_or_planning": [
+          "assemble_them_all_rotation_official",
+          "assembly_planner_dataset"
+        ]
+      }
+    },
+    "hero_local_datasets": {
+      "rpwang_bimanual_insert_force_full": {
+        "disk": {
+          "bytes": 7949364425,
+          "mb": 7949.364,
+          "gb": 7.9494,
+          "gib": 7.4034,
+          "files": 907,
+          "top_exts": [
+            [
+              ".parquet",
+              858
+            ],
+            [
+              ".mp4",
+              39
+            ],
+            [
+              ".json",
+              8
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".md",
+              1
+            ]
+          ]
+        },
+        "episodes": 854,
+        "frames": 265129,
+        "fps": 30,
+        "insert_ok_frame_ratio": 0.1027,
+        "wrist_right_F_N": {
+          "mean": 6.322,
+          "p95": 6.725,
+          "max": 70.636
+        },
+        "wrist_left_F_N": {
+          "mean": 7.533,
+          "p95": 10.403,
+          "max": 173.254
+        },
+        "wrist_right_T_Nm": {
+          "mean": 0.311,
+          "p95": 0.457,
+          "max": 4.682
+        },
+        "wrist_left_T_Nm": {
+          "mean": 0.381,
+          "p95": 0.848,
+          "max": 12.078
+        },
+        "right_finger_12d_norm": {
+          "mean": 5.617,
+          "p95": 10.777
+        },
+        "left_finger_12d_norm": {
+          "mean": 8.322,
+          "p95": 10.801
+        }
+      },
+      "reassemble_official_multimodal": {
+        "disk": {
+          "bytes": 12269392570,
+          "mb": 12269.393,
+          "gb": 12.2694,
+          "gib": 11.4268,
+          "files": 163,
+          "top_exts": [
+            [
+              ".json",
+              155
+            ],
+            [
+              ".h5",
+              6
+            ],
+            [
+              ".npz",
+              1
+            ],
+            [
+              ".zip",
+              1
+            ]
+          ]
+        },
+        "extracted_h5_episodes": 6,
+        "total_json_manifests": 155,
+        "measured_ft_samples": 2484361,
+        "event_camera_events": 312242121,
+        "measured_F_N": {
+          "mean": 14.236,
+          "p95": 20.482,
+          "max": 39.205
+        },
+        "measured_T_Nm": {
+          "mean": 0.241,
+          "p95": 0.677,
+          "max": 3.465
+        }
+      },
+      "furniturebench_round_table_intervention": {
+        "disk": {
+          "bytes": 5546723240,
+          "mb": 5546.723,
+          "gb": 5.5467,
+          "gib": 5.1658,
+          "files": 10,
+          "top_exts": [
+            [
+              ".lock",
+              3
+            ],
+            [
+              ".metadata",
+              3
+            ],
+            [
+              "<none>",
+              2
+            ],
+            [
+              ".md",
+              1
+            ],
+            [
+              ".hdf5",
+              1
+            ]
+          ]
+        },
+        "episodes": 16,
+        "total_steps": 13665,
+        "mean_ep_steps": 854.1,
+        "human_intervention_steps": 5692,
+        "human_intervention_ratio": 0.4165,
+        "robot_action_steps": 10273,
+        "success_episodes": 0
+      },
+      "aloha_tactile_unscrew_official": {
+        "disk": {
+          "bytes": 5843648251,
+          "mb": 5843.648,
+          "gb": 5.8436,
+          "gib": 5.4423,
+          "files": 59,
+          "top_exts": [
+            [
+              ".mp4",
+              34
+            ],
+            [
+              ".json",
+              6
+            ],
+            [
+              ".lock",
+              6
+            ],
+            [
+              ".metadata",
+              6
+            ],
+            [
+              ".parquet",
+              3
+            ],
+            [
+              "<none>",
+              2
+            ]
+          ]
+        },
+        "robot_type": "aloha",
+        "episodes": 100,
+        "frames": 171291,
+        "fps": 50,
+        "modality": [
+          "real ALOHA bimanual actions and states",
+          "three RGB views",
+          "six left-gripper tactile camera views"
+        ]
+      },
+      "droid_1_0_1_manipulation_subset": {
+        "disk": {
+          "bytes": 18601879,
+          "mb": 18.602,
+          "gb": 0.0186,
+          "gib": 0.0173,
+          "files": 47,
+          "top_exts": [
+            [
+              ".mp4",
+              40
+            ],
+            [
+              ".json",
+              4
+            ],
+            [
+              ".parquet",
+              3
+            ]
+          ]
+        },
+        "robot_type": "Franka",
+        "episodes": 20,
+        "frames": 5807,
+        "fps": 15,
+        "modality": [
+          "real-world Franka robot demonstrations",
+          "8-D joint-position and gripper actions",
+          "8-D joint-position and gripper state",
+          "two RGB views stored per episode",
+          "language/task metadata and source success fields"
+        ]
+      },
+      "bimanual_truss_assembly_v1": {
+        "disk": {
+          "bytes": 1683084031,
+          "mb": 1683.084,
+          "gb": 1.6831,
+          "gib": 1.5675,
+          "files": 38,
+          "top_exts": [
+            [
+              ".lock",
+              11
+            ],
+            [
+              ".metadata",
+              11
+            ],
+            [
+              ".json",
+              5
+            ],
+            [
+              ".mp4",
+              4
+            ],
+            [
+              ".parquet",
+              3
+            ],
+            [
+              "<none>",
+              2
+            ]
+          ]
+        },
+        "robot_type": "bi_so101_follower",
+        "episodes": 30,
+        "frames": 21720,
+        "fps": 30,
+        "modality": [
+          "real-world dual-arm joint actions and states",
+          "front and two wrist RGB videos"
+        ]
+      },
+      "bimanual_intel_processor_assembly": {
+        "disk": {
+          "bytes": 465278119,
+          "mb": 465.278,
+          "gb": 0.4653,
+          "gib": 0.4333,
+          "files": 50,
+          "top_exts": [
+            [
+              ".mp4",
+              27
+            ],
+            [
+              ".parquet",
+              19
+            ],
+            [
+              ".json",
+              2
+            ],
+            [
+              ".md",
+              1
+            ],
+            [
+              "<none>",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": 200,
+        "frames": 112179,
+        "fps": 30,
+        "modality": [
+          "BimanualWidowXAI dual-arm joint actions and states",
+          "left, overhead and right RGB video"
+        ]
+      },
+      "cortx_bimanual_sandwich_full": {
+        "disk": {
+          "bytes": 5070732994,
+          "mb": 5070.733,
+          "gb": 5.0707,
+          "gib": 4.7225,
+          "files": 91,
+          "top_exts": [
+            [
+              ".mp4",
+              53
+            ],
+            [
+              ".parquet",
+              31
+            ],
+            [
+              ".json",
+              5
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".md",
+              1
+            ]
+          ]
+        },
+        "robot_type": "bi_so_follower",
+        "episodes": 55,
+        "frames": 168768,
+        "fps": 30,
+        "modality": [
+          "LeRobot v3 bimanual joint actions and states",
+          "three 480x640 AV1 RGB streams"
+        ]
+      },
+      "maniskill_recovery_full": {
+        "disk": {
+          "bytes": 14818553982,
+          "mb": 14818.554,
+          "gb": 14.8186,
+          "gib": 13.8009,
+          "files": 278,
+          "top_exts": [
+            [
+              ".parquet",
+              269
+            ],
+            [
+              ".json",
+              5
+            ],
+            [
+              ".jsonl",
+              2
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".md",
+              1
+            ]
+          ]
+        },
+        "robot_type": "panda",
+        "episodes": 269,
+        "frames": 89338,
+        "fps": 10,
+        "modality": [
+          "Panda ManiSkill state/actions",
+          "two embedded 256x256 RGB views",
+          "per-episode Parquet"
+        ]
+      },
+      "reboot26_m12_fastener_install_full": {
+        "disk": {
+          "bytes": 34001120495,
+          "mb": 34001.12,
+          "gb": 34.0011,
+          "gib": 31.666,
+          "files": 83,
+          "top_exts": [
+            [
+              ".parquet",
+              62
+            ],
+            [
+              ".mp4",
+              15
+            ],
+            [
+              ".json",
+              4
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".md",
+              1
+            ]
+          ]
+        },
+        "robot_type": "bi_widowxai_follower_robot",
+        "episodes": 60,
+        "frames": 53864,
+        "fps": 30,
+        "modality": [
+          "bi_widowxai_follower_robot dual-arm joint actions and states",
+          "four 640x480 RGB videos",
+          "four 480x640 uint16 depth PNG streams",
+          "task and episode metadata"
+        ]
+      },
+      "reboot26_m12_fastener_remove_full": {
+        "disk": {
+          "bytes": 34207582212,
+          "mb": 34207.582,
+          "gb": 34.2076,
+          "gib": 31.8583,
+          "files": 83,
+          "top_exts": [
+            [
+              ".parquet",
+              62
+            ],
+            [
+              ".mp4",
+              15
+            ],
+            [
+              ".json",
+              4
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".md",
+              1
+            ]
+          ]
+        },
+        "robot_type": "bi_widowxai_follower_robot",
+        "episodes": 60,
+        "frames": 53873,
+        "fps": 30,
+        "modality": [
+          "bi_widowxai_follower_robot dual-arm joint actions and states",
+          "four 640x480 RGB videos",
+          "four 480x640 uint16 depth PNG streams",
+          "task and episode metadata"
+        ]
+      },
+      "contactworld_insertion_peg": {
+        "disk": {
+          "bytes": 10891997656,
+          "mb": 10891.998,
+          "gb": 10.892,
+          "gib": 10.144,
+          "files": 15056,
+          "top_exts": [
+            [
+              ".0",
+              14903
+            ],
+            [
+              "<none>",
+              147
+            ],
+            [
+              ".mp4",
+              2
+            ],
+            [
+              ".json",
+              1
+            ],
+            [
+              ".gz",
+              1
+            ],
+            [
+              ".lock",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": null,
+        "frames": null,
+        "fps": null,
+        "modality": []
+      },
+      "contactworld_insertion_usb": {
+        "disk": {
+          "bytes": 16403567581,
+          "mb": 16403.568,
+          "gb": 16.4036,
+          "gib": 15.277,
+          "files": 18484,
+          "top_exts": [
+            [
+              ".0",
+              18228
+            ],
+            [
+              "<none>",
+              240
+            ],
+            [
+              ".ckpt",
+              12
+            ],
+            [
+              ".gz",
+              2
+            ],
+            [
+              ".json",
+              1
+            ],
+            [
+              ".mp4",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": null,
+        "frames": null,
+        "fps": null,
+        "modality": []
+      },
+      "robust_assembly_aklab_one_leg_low": {
+        "disk": {
+          "bytes": 4560572997,
+          "mb": 4560.573,
+          "gb": 4.5606,
+          "gib": 4.2474,
+          "files": 2,
+          "top_exts": [
+            [
+              ".json",
+              1
+            ],
+            [
+              ".zip",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": 100,
+        "frames": 48614,
+        "fps": null,
+        "modality": [
+          "simulated one-leg furniture assembly actions and robot/part states",
+          "two RGB views",
+          "bilateral tactile RGB and depth",
+          "fingertip contact forces"
+        ]
+      },
+      "dexmimicgen_three_piece_assembly": {
+        "disk": {
+          "bytes": 4322925764,
+          "mb": 4322.926,
+          "gb": 4.3229,
+          "gib": 4.026,
+          "files": 4,
+          "top_exts": [
+            [
+              ".json",
+              1
+            ],
+            [
+              ".source",
+              1
+            ],
+            [
+              ".md",
+              1
+            ],
+            [
+              ".hdf5",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": 1006,
+        "frames": 239827,
+        "fps": null,
+        "modality": [
+          "simulated dual-arm actions",
+          "simulator states",
+          "three RGB observations",
+          "object-relative poses and generation metadata"
+        ]
+      },
+      "dexmimicgen_two_arm_threading": {
+        "disk": {
+          "bytes": 3913398726,
+          "mb": 3913.399,
+          "gb": 3.9134,
+          "gib": 3.6446,
+          "files": 2,
+          "top_exts": [
+            [
+              ".json",
+              1
+            ],
+            [
+              ".hdf5",
+              1
+            ]
+          ]
+        },
+        "robot_type": "",
+        "episodes": 1025,
+        "frames": 218858,
+        "fps": null,
+        "modality": [
+          "simulated dual-arm actions",
+          "simulator states",
+          "three RGB observations",
+          "generation metadata"
+        ]
+      },
+      "assembly101_labels_and_annotations": {
+        "disk_labels": {
+          "bytes": 188318726,
+          "mb": 188.319,
+          "gb": 0.1883,
+          "gib": 0.1754,
+          "files": 7,
+          "top_exts": [
+            [
+              ".csv",
+              4
+            ],
+            [
+              ".json",
+              1
+            ],
+            [
+              ".jsonl",
+              1
+            ],
+            [
+              ".txt",
+              1
+            ]
+          ]
+        },
+        "disk_annotations": {
+          "bytes": 43094,
+          "mb": 0.043,
+          "gb": 0.0,
+          "gib": 0.0,
+          "files": 33,
+          "top_exts": [
+            [
+              ".sample",
+              14
+            ],
+            [
+              "<none>",
+              13
+            ],
+            [
+              ".md",
+              3
+            ],
+            [
+              ".rev",
+              1
+            ],
+            [
+              ".pack",
+              1
+            ],
+            [
+              ".idx",
+              1
+            ]
+          ]
+        },
+        "sequences": 361,
+        "fine_grained_events": 85132,
+        "unique_toys": 16,
+        "splits": {
+          "train": 211,
+          "validation": 62,
+          "test": 88
+        }
+      },
+      "ikea_asm_mirror_annotations": {
+        "disk": {
+          "bytes": 1267856,
+          "mb": 1.268,
+          "gb": 0.0013,
+          "gib": 0.0012,
+          "files": 6,
+          "top_exts": [
+            [
+              ".zip",
+              2
+            ],
+            [
+              ".md",
+              1
+            ],
+            [
+              "<none>",
+              1
+            ],
+            [
+              ".json",
+              1
+            ],
+            [
+              ".tsv",
+              1
+            ]
+          ]
+        },
+        "video_sequences": 371,
+        "annotated_action_segments": 8413
+      }
+    },
+    "smplx": {
+      "disk": {
+        "bytes": 326299682,
+        "mb": 326.3,
+        "gb": 0.3263,
+        "gib": 0.3039,
+        "files": 4,
+        "top_exts": [
+          [
+            ".npz",
+            3
+          ],
+          [
+            ".txt",
+            1
+          ]
+        ]
+      },
+      "version": "This is \"Version 1.0\" of SMPL-X.",
+      "models": {
+        "SMPLX_FEMALE.npz": {
+          "mb": 108.79,
+          "vertices": 10475,
+          "joints": 55,
+          "hand_pca_left": [
+            45,
+            45
+          ],
+          "hand_pca_right": [
+            45,
+            45
+          ],
+          "num_keys": 22
+        },
+        "SMPLX_MALE.npz": {
+          "mb": 108.75,
+          "vertices": 10475,
+          "joints": 55,
+          "hand_pca_left": [
+            45,
+            45
+          ],
+          "hand_pca_right": [
+            45,
+            45
+          ],
+          "num_keys": 22
+        },
+        "SMPLX_NEUTRAL.npz": {
+          "mb": 108.75,
+          "vertices": 10475,
+          "joints": 55,
+          "hand_pca_left": [
+            45,
+            45
+          ],
+          "hand_pca_right": [
+            45,
+            45
+          ],
+          "num_keys": 22
+        }
+      }
+    },
+    "all_96_directories_inventory": [
+      {
+        "name": "aloha_sim_insertion_human",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/aloha_sim_insertion_human",
+        "bytes": 91354521,
+        "gb": 0.0914,
+        "files": 14,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Insert the peg into the socket.",
+          "source_robot_type": "aloha",
+          "episodes": 50,
+          "frames": 25000,
+          "fps": 50,
+          "source_files": 11,
+          "av1_video_files": 1,
+          "rgb_views": 1,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated dual-arm action and state",
+          "top-view RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_human"
+      },
+      {
+        "name": "aloha_sim_insertion_scripted",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/aloha_sim_insertion_scripted",
+        "bytes": 71000559,
+        "gb": 0.071,
+        "files": 13,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Insert the peg into the socket.",
+          "source_robot_type": "aloha",
+          "episodes": 50,
+          "frames": 20000,
+          "fps": 50,
+          "source_files": 10,
+          "av1_video_files": 1,
+          "rgb_views": 1,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated dual-arm action and state",
+          "top-view RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/lerobot/aloha_sim_insertion_scripted"
+      },
+      {
+        "name": "aloha_static_screw_driver_lerobot",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/aloha_static_screw_driver_lerobot",
+        "bytes": 1458001,
+        "gb": 0.0015,
+        "files": 8,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "aloha_tactile_unscrew_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/aloha_tactile_unscrew_official",
+        "bytes": 5843648251,
+        "gb": 5.8436,
+        "files": 59,
+        "tags": [
+          "tactile",
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "unscrew the screw",
+          "episodes": 100,
+          "frames": 171291,
+          "fps": 50,
+          "source_files": 41,
+          "av1_video_files": 34,
+          "rgb_views": 3,
+          "left_gripper_tactile_views": 6,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 90,
+          "local_validation": 10
+        },
+        "modality": [
+          "real ALOHA bimanual actions and states",
+          "three RGB views",
+          "six left-gripper tactile camera views"
+        ],
+        "source_url": "https://huggingface.co/datasets/mjkim00/aloha_unscrew_act_sara"
+      },
+      {
+        "name": "assemble_them_all_rotation_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/assemble_them_all_rotation_official",
+        "bytes": 22085890,
+        "gb": 0.0221,
+        "files": 50,
+        "tags": [
+          "cad_planning"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "joint_assembly_cases_existing": 8776,
+          "joint_assembly_obj_parts_existing": 17552,
+          "multi_assembly_cases_existing": 4196,
+          "multi_assembly_obj_parts_existing": 49782,
+          "rotation_cases_new": 24,
+          "rotation_obj_parts_new": 48,
+          "rotation_categories": {
+            "screw": 8,
+            "puzzle": 8,
+            "general": 8
+          }
+        },
+        "modality": [
+          "assembled-position OBJ part meshes",
+          "source planning benchmark code"
+        ],
+        "source_url": "https://github.com/yunshengtian/Assemble-Them-All"
+      },
+      {
+        "name": "assembly101_annotations",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/assembly101_annotations",
+        "bytes": 43094,
+        "gb": 0.0,
+        "files": 33,
+        "tags": [
+          "human_assembly"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "assembly101_labels",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/assembly101_labels",
+        "bytes": 188318726,
+        "gb": 0.1883,
+        "files": 7,
+        "tags": [
+          "human_assembly"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "action_classes": 1380,
+          "train_segments": 566855,
+          "validation_segments": 186788,
+          "test_segments": 259880,
+          "recording_sequences": 361,
+          "view_deduplicated_events": 85132,
+          "identical_duplicate_rows": 1818,
+          "single_frame_segments": 300,
+          "video_files": 0
+        },
+        "modality": [
+          "human assembly action labels",
+          "video references",
+          "30-fps segment indexes"
+        ],
+        "source_url": "https://github.com/assembly-101/assembly101-annotations"
+      },
+      {
+        "name": "assembly_peg_insertion_lukasskellijs",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/assembly_peg_insertion_lukasskellijs",
+        "bytes": 1561937,
+        "gb": 0.0016,
+        "files": 13,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "insert the peg into the hole",
+          "episodes": 58,
+          "frames": 812,
+          "fps": 5,
+          "action_dimensions": 7,
+          "state_dimensions": 14,
+          "rgb_views": 2,
+          "image_size": [
+            224,
+            224
+          ],
+          "local_train_episodes": 52,
+          "local_validation_episodes": 6,
+          "local_train_frames": 728,
+          "local_validation_frames": 84
+        },
+        "modality": [
+          "LeRobot v3 simulated actions and state",
+          "two 224x224 H.264 RGB views",
+          "single peg-insertion language task"
+        ],
+        "source_url": "https://huggingface.co/datasets/lukasskellijs/assembly-peg-insertion"
+      },
+      {
+        "name": "assembly_planner_dataset",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/assembly_planner_dataset",
+        "bytes": 116503122,
+        "gb": 0.1165,
+        "files": 92,
+        "tags": [
+          "cad_planning"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "assembly_cases": 2,
+          "step_files": 2,
+          "solidworks_assemblies": 2,
+          "solidworks_parts": 38
+        },
+        "modality": [
+          "STEP CAD",
+          "SolidWorks CAD",
+          "text disassembly plans"
+        ],
+        "source_url": "https://github.com/carlosmccosta/AssemblyPlannerDataset"
+      },
+      {
+        "name": "autobio_screw_loose_mujoco",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/autobio_screw_loose_mujoco",
+        "bytes": 760695991,
+        "gb": 0.7607,
+        "files": 1226,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "dual ALOHA arms unscrew a cap from a centrifuge tube",
+          "episodes": 100,
+          "frames": 136834,
+          "fps": 50,
+          "source_files": 406,
+          "av1_video_files": 300,
+          "rgb_views": 3,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 90,
+          "local_validation": 10
+        },
+        "modality": [
+          "simulated bimanual ALOHA actions and states",
+          "head and two wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/autobio-bench/screw_loose-mujoco"
+      },
+      {
+        "name": "autobio_screw_tighten_mujoco",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/autobio_screw_tighten_mujoco",
+        "bytes": 890077627,
+        "gb": 0.8901,
+        "files": 410,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "dual ALOHA arms screw a cap onto a centrifuge tube",
+          "episodes": 100,
+          "frames": 154830,
+          "fps": 50,
+          "source_files": 406,
+          "av1_video_files": 300,
+          "rgb_views": 3,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 90,
+          "local_validation": 10
+        },
+        "modality": [
+          "simulated bimanual ALOHA actions and states",
+          "head and two wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/autobio-bench/screw_tighten-mujoco"
+      },
+      {
+        "name": "bimanual_intel_processor_assembly",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/bimanual_intel_processor_assembly",
+        "bytes": 465278119,
+        "gb": 0.4653,
+        "files": 50,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "bimanual processor and attachment placement",
+          "episodes": 200,
+          "frames": 112179,
+          "fps": 30,
+          "rgb_views": 3,
+          "action_dimensions": 28
+        },
+        "modality": [
+          "BimanualWidowXAI dual-arm joint actions and states",
+          "left, overhead and right RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/rhecker/bimanual-intel-assembly"
+      },
+      {
+        "name": "bimanual_intel_processor_subtask_annotations",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/bimanual_intel_processor_subtask_annotations",
+        "bytes": 3543568,
+        "gb": 0.0035,
+        "files": 9,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "processor assembly stage annotation overlay",
+          "episodes": 48,
+          "frames": 35542,
+          "annotated_episodes": 4,
+          "annotated_frames": 3475
+        },
+        "modality": [
+          "five stage IDs and interval annotations",
+          "shared main-source actions, states and three RGB views"
+        ],
+        "source_url": "https://huggingface.co/datasets/rhecker/bimanual-intel-assembly-subtask"
+      },
+      {
+        "name": "bimanual_truss_assembly_v1",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/bimanual_truss_assembly_v1",
+        "bytes": 1683084031,
+        "gb": 1.6831,
+        "files": 38,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "bimanual truss assembly",
+          "source_robot_type": "bi_so101_follower",
+          "episodes": 30,
+          "frames": 21720,
+          "fps": 30,
+          "rgb_views": 3,
+          "action_dimensions": 12,
+          "state_dimensions": 12,
+          "local_train": 27,
+          "local_validation": 3
+        },
+        "modality": [
+          "real-world dual-arm joint actions and states",
+          "front and two wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/wry123456/bimanual_truss_assembly_v1"
+      },
+      {
+        "name": "burger_assembly_v1",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/burger_assembly_v1",
+        "bytes": 3273550402,
+        "gb": 3.2736,
+        "files": 73,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "place burger ingredients on a plate",
+          "episodes": 11,
+          "frames": 6753,
+          "fps": 5,
+          "rgb_views": 3,
+          "state_dimensions": 7,
+          "stored_action_dimensions": 7
+        },
+        "modality": [
+          "three inline 300x300 RGB camera images",
+          "UR10e joint state and next-state target"
+        ],
+        "source_url": "https://huggingface.co/datasets/rksr/burger-assembly-v1"
+      },
+      {
+        "name": "contactworld_insertion_peg",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/contactworld_insertion_peg",
+        "bytes": 10891997656,
+        "gb": 10.892,
+        "files": 15056,
+        "tags": [
+          "tactile"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "contactworld_insertion_usb",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/contactworld_insertion_usb",
+        "bytes": 16403567581,
+        "gb": 16.4036,
+        "files": 18484,
+        "tags": [
+          "tactile"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "contactworld_screwing_nut",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/contactworld_screwing_nut",
+        "bytes": 8442769408,
+        "gb": 8.4428,
+        "files": 1,
+        "tags": [
+          "tactile"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "cortx_bimanual_sandwich_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/cortx_bimanual_sandwich_full",
+        "bytes": 5070732994,
+        "gb": 5.0707,
+        "files": 91,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "assemble sandwich with bread, lettuce, paprika, and cheese",
+          "episodes": 55,
+          "frames": 158343,
+          "declared_frames": 168768,
+          "missing_global_index_rows": 10425,
+          "fps": 30,
+          "action_dimensions": 12,
+          "state_dimensions": 12,
+          "rgb_views": 3,
+          "local_episodes": 4,
+          "local_frames": 13262,
+          "full_source_approx_bytes": 5070703197
+        },
+        "modality": [
+          "LeRobot v3 bimanual joint actions and states",
+          "three 480x640 AV1 RGB streams"
+        ],
+        "source_url": "https://huggingface.co/datasets/cortx-labs/bimanual-sandwich-assembly"
+      },
+      {
+        "name": "cortx_bimanual_sandwich_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/cortx_bimanual_sandwich_sample",
+        "bytes": 649493,
+        "gb": 0.0006,
+        "files": 7,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "cylinder_ring_assembly",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/cylinder_ring_assembly",
+        "bytes": 338410805,
+        "gb": 0.3384,
+        "files": 8,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "assemble cylinder into ring",
+          "episodes": 1062,
+          "frames": 199022,
+          "fps": 30,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "cylinder_pickup_clips": 237,
+          "ring_pickup_clips": 375,
+          "insertion_clips": 450,
+          "advertised_rgb_views": 4,
+          "local_front_video_shards": 2
+        },
+        "modality": [
+          "bi_so107_follower bimanual actions and joint states",
+          "three source subtask strings",
+          "sampled front RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/thewisp/cylinder_ring_assembly"
+      },
+      {
+        "name": "davian_bolt_tightening",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/davian_bolt_tightening",
+        "bytes": 1499188857,
+        "gb": 1.4992,
+        "files": 90,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "twist yellow screw clockwise by 90 degrees",
+          "episodes": 60,
+          "frames": 13760,
+          "fps": 20,
+          "rgb_views": 3,
+          "action_dimensions": 8,
+          "state_dimensions": 29,
+          "three_view_complete_episodes": 59,
+          "local_train_episodes": 53,
+          "local_validation_episodes": 6
+        },
+        "modality": [
+          "recorded real-world robot pose/gripper actions and states",
+          "wrist and two rear RGB videos",
+          "per-episode task instruction"
+        ],
+        "source_url": "https://huggingface.co/datasets/DAVIAN-Robotics/bolt_tightening"
+      },
+      {
+        "name": "dexmg_three_piece_failures",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/dexmg_three_piece_failures",
+        "bytes": 196665982,
+        "gb": 0.1967,
+        "files": 34,
+        "tags": [
+          "bimanual",
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "two-arm three-piece assembly",
+          "episodes": 200,
+          "frames": 100000,
+          "fps": 20,
+          "rgb_views": 3,
+          "action_dimensions": 14,
+          "state_dimensions": 18
+        },
+        "modality": [
+          "simulated dual-arm actions and states",
+          "agent and two wrist RGB videos",
+          "synthetic reward and done fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/chomeed/dexmg_two_arm_three_piece_assembly_failures"
+      },
+      {
+        "name": "dexmimicgen_three_piece_assembly",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/dexmimicgen_three_piece_assembly",
+        "bytes": 4322925764,
+        "gb": 4.3229,
+        "files": 4,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "TwoArmThreePieceAssembly",
+          "environment_version": "1.5.1",
+          "robots": [
+            "Panda",
+            "Panda"
+          ],
+          "control_frequency_hz": 20,
+          "episodes": 1006,
+          "steps": 239827,
+          "action_dimensions": 14,
+          "state_dimensions": 76,
+          "rgb_views": 3
+        },
+        "modality": [
+          "simulated dual-arm actions",
+          "simulator states",
+          "three RGB observations",
+          "object-relative poses and generation metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/MimicGen/dexmimicgen_datasets"
+      },
+      {
+        "name": "dexmimicgen_two_arm_threading",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/dexmimicgen_two_arm_threading",
+        "bytes": 3913398726,
+        "gb": 3.9134,
+        "files": 2,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "TwoArmThreading",
+          "environment_version": "1.5.1",
+          "robots": [
+            "Panda",
+            "Panda"
+          ],
+          "control_frequency_hz": 20,
+          "episodes": 1025,
+          "steps": 218858,
+          "action_dimensions": 14,
+          "state_dimensions": 63,
+          "rgb_views": 3
+        },
+        "modality": [
+          "simulated dual-arm actions",
+          "simulator states",
+          "three RGB observations",
+          "generation metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/MimicGen/dexmimicgen_datasets"
+      },
+      {
+        "name": "droid_1_0_1_manipulation_subset",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/droid_1_0_1_manipulation_subset",
+        "bytes": 18601879,
+        "gb": 0.0186,
+        "files": 47,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "robot": "Franka",
+          "episodes": 20,
+          "frames": 5807,
+          "action_dimensions": 8,
+          "state_dimensions": 8,
+          "fps": 15,
+          "rgb_views": 2,
+          "image_size": [
+            180,
+            320
+          ],
+          "video_files": 40,
+          "source_episode_ids": [
+            1,
+            12,
+            17,
+            21,
+            35,
+            47,
+            55,
+            71,
+            89,
+            92,
+            102,
+            110,
+            117,
+            124,
+            141,
+            150,
+            168,
+            177,
+            206,
+            291
+          ]
+        },
+        "modality": [
+          "real-world Franka robot demonstrations",
+          "8-D joint-position and gripper actions",
+          "8-D joint-position and gripper state",
+          "two RGB views stored per episode",
+          "language/task metadata and source success fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/lerobot/droid_1.0.1"
+      },
+      {
+        "name": "droid_1_0_1_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/droid_1_0_1_sample",
+        "bytes": 3526292,
+        "gb": 0.0035,
+        "files": 9,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "robot": "Franka",
+          "episodes": 3,
+          "frames": 844,
+          "action_dimensions": 8,
+          "state_dimensions": 8,
+          "fps": 15,
+          "rgb_views": 2,
+          "image_size": [
+            180,
+            320
+          ],
+          "video_files": 2,
+          "source_total_episodes": 95658,
+          "source_total_frames": 27630375,
+          "source_episode_success_fields": 3
+        },
+        "modality": [
+          "real-world Franka robot demonstrations",
+          "8-D joint-position and gripper actions",
+          "8-D joint-position and gripper state",
+          "two RGB views",
+          "language/task metadata and source success field"
+        ],
+        "source_url": "https://huggingface.co/datasets/lerobot/droid_1.0.1"
+      },
+      {
+        "name": "extend_msd_connector",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/extend_msd_connector",
+        "bytes": 1278845050,
+        "gb": 1.2788,
+        "files": 524,
+        "tags": [
+          "force_torque"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "pick and plug MSD connector into black slot",
+          "source_robot_type": "stationary",
+          "episodes": 56,
+          "frames": 55440,
+          "fps": 30,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "state_dimensions": 7,
+          "raw_extra_vector_columns": [
+            "observation.effort",
+            "observation.qvel"
+          ],
+          "local_train": 50,
+          "local_validation": 6
+        },
+        "modality": [
+          "real-world joint actions and states",
+          "two RGB videos",
+          "raw joint effort and velocity columns"
+        ],
+        "source_url": "https://huggingface.co/datasets/extend-robotics/pick-and-plug-msd-connector"
+      },
+      {
+        "name": "franka_nut_assembly_square_v3",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_assembly_square_v3",
+        "bytes": 205427827,
+        "gb": 0.2054,
+        "files": 56,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 50,
+          "frames": 8970,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "state_dimensions": 7,
+          "invalid_terminal_frames": 50,
+          "success_positive_frames": 8970,
+          "local_train": 45,
+          "local_validation": 5,
+          "local_train_valid_frames": 7956,
+          "local_validation_valid_frames": 964
+        },
+        "modality": [
+          "recorded Cartesian action and end-effector state",
+          "joint positions",
+          "four-camera RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/franka-nut-assembly-square-v3"
+      },
+      {
+        "name": "franka_nut_blind_eval_r1",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_blind_eval_r1",
+        "bytes": 282953311,
+        "gb": 0.283,
+        "files": 55,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 30,
+          "frames": 12065,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "source_success_outcomes": 4,
+          "source_failure_outcomes": 14,
+          "source_timeout_outcomes": 12,
+          "source_policy_rounds_each": 15
+        },
+        "modality": [
+          "source-reported two-policy blind evaluation outcomes",
+          "recorded real-world actions and states",
+          "four-camera H.264 RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/blind-eval-nut-assembly-square-r1-vs-r2-2026-02-16-r1"
+      },
+      {
+        "name": "franka_nut_calibration_dp_v3",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_calibration_dp_v3",
+        "bytes": 487597004,
+        "gb": 0.4876,
+        "files": 410,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 30,
+          "frames": 10983,
+          "valid_action_rows": 10953,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "source_success_outcomes": 4,
+          "source_failure_outcomes": 8,
+          "source_timeout_outcomes": 18,
+          "source_policy_rounds": {
+            "0": 15,
+            "1": 11,
+            "2": 4
+          }
+        },
+        "modality": [
+          "source-reported three-policy calibration outcomes",
+          "recorded real-world actions and states",
+          "four-camera H.264 RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/calibrate-dp-nut-assembly-square-v3-2026-02-18"
+      },
+      {
+        "name": "franka_nut_dagger_dp_v2",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_dagger_dp_v2",
+        "bytes": 331783352,
+        "gb": 0.3318,
+        "files": 38,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 30,
+          "frames": 14425,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "source_success_episodes": 29,
+          "source_failure_episodes": 1,
+          "source_intervention_positive_frames": 77,
+          "local_train_success_episodes": 26,
+          "local_validation_success_episodes": 3
+        },
+        "modality": [
+          "recorded real-world Cartesian velocity and gripper actions",
+          "four-camera H.264 RGB video",
+          "source and intervention marker fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/dagger-dp-nut-assembly-square-v2-2026-02-15"
+      },
+      {
+        "name": "franka_nut_dagger_dp_v2_r2",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_dagger_dp_v2_r2",
+        "bytes": 278624547,
+        "gb": 0.2786,
+        "files": 14,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 29,
+          "frames": 12067,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "source_success_episodes": 28,
+          "source_failure_episodes": 1,
+          "source_intervention_positive_frames": 60,
+          "local_train_success_episodes": 25,
+          "local_validation_success_episodes": 3
+        },
+        "modality": [
+          "recorded real-world Cartesian velocity and gripper actions",
+          "four-camera H.264 RGB video",
+          "source and intervention marker fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/dagger-dp-nut-assembly-square-v2-r2-2026-02-15"
+      },
+      {
+        "name": "franka_nut_rollout_dp_v2",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/franka_nut_rollout_dp_v2",
+        "bytes": 77829875,
+        "gb": 0.0778,
+        "files": 37,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "franka_nut_assembly_square",
+          "episodes": 10,
+          "frames": 3369,
+          "fps": 15,
+          "rgb_views": 4,
+          "action_dimensions": 7,
+          "source_success_episodes": 0,
+          "invalid_terminal_frames": 10
+        },
+        "modality": [
+          "recorded real-world Cartesian velocity and gripper actions",
+          "four-camera H.264 RGB video",
+          "source failure-process labels"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/rollout-dp-nut-assembly-square-v2-2026-02-15"
+      },
+      {
+        "name": "furniturebench_lerobot_subset",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/furniturebench_lerobot_subset",
+        "bytes": 4832850838,
+        "gb": 4.8329,
+        "files": 1745,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "tasks": 9,
+          "episodes": 580,
+          "development_train": 519,
+          "local_holdout": 61,
+          "frames": 892740,
+          "parquet_files": 580,
+          "front_videos": 580,
+          "wrist_videos": 580
+        },
+        "modality": [
+          "real-world furniture assembly video",
+          "converted robot states",
+          "converted robot actions"
+        ],
+        "source_url": "https://huggingface.co/datasets/IPEC-COMMUNITY/furniture_bench_dataset_lerobot"
+      },
+      {
+        "name": "furniturebench_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/furniturebench_official",
+        "bytes": 64084893529,
+        "gb": 64.0849,
+        "files": 156,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "furniturebench_round_table_intervention",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/furniturebench_round_table_intervention",
+        "bytes": 5546723240,
+        "gb": 5.5467,
+        "files": 10,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "round_table",
+          "episodes": 16,
+          "frames": 13665,
+          "rgb_views": 2,
+          "robot_state_dimensions": 8,
+          "robot_action_dimensions": 10,
+          "teacher_action_dimensions": 10,
+          "teacher_action_unflagged_frames": 5692,
+          "both_actions_unflagged_frames": 2300,
+          "if_success_true_frames": 0
+        },
+        "modality": [
+          "two normalized 240x320 RGB views",
+          "8-D robot state",
+          "10-D robot and teacher action arrays",
+          "action-availability flags"
+        ],
+        "source_url": "https://huggingface.co/datasets/Zhaoting123/Furniture_Bench_Round_Table_Assembly"
+      },
+      {
+        "name": "ikea_asm_mirror_annotations",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/ikea_asm_mirror_annotations",
+        "bytes": 1267856,
+        "gb": 0.0013,
+        "files": 6,
+        "tags": [
+          "human_assembly"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "human_assembly_sequences": 371,
+          "annotation_training": 254,
+          "annotation_testing": 117,
+          "action_segments": 8413,
+          "distinct_labels": 33,
+          "furniture_categories": 4,
+          "rgb_video_archives_local": 0
+        },
+        "modality": [
+          "human furniture-assembly step labels",
+          "camera calibration"
+        ],
+        "source_url": "https://huggingface.co/datasets/NeqCene/ikea_asm"
+      },
+      {
+        "name": "isaaclab_gear_assembly_teleop",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/isaaclab_gear_assembly_teleop",
+        "bytes": 6447630464,
+        "gb": 6.4476,
+        "files": 512,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "simulated gear insertion",
+          "episodes": 100,
+          "steps": 14684,
+          "rgb_views": 3,
+          "action_dimensions": 7,
+          "numeric_arrays": 9,
+          "local_train": 90,
+          "local_validation": 10
+        },
+        "modality": [
+          "Isaac Lab teleoperation actions",
+          "end-effector, joint, gear and shaft states",
+          "three RGB camera arrays"
+        ],
+        "source_url": "https://huggingface.co/datasets/michzeng/IsaacLab-GearAssembly-Teleop"
+      },
+      {
+        "name": "koch_screwdriver_orange_panel",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/koch_screwdriver_orange_panel",
+        "bytes": 2700022781,
+        "gb": 2.7,
+        "files": 1284,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "clockwise screwdriver motion at orange-panel screw",
+          "episodes": 103,
+          "frames": 19193,
+          "fps": 30,
+          "rgb_views": 3,
+          "action_dimensions": 6,
+          "panel_task_episodes": 102,
+          "panel_train_episodes": 92,
+          "panel_validation_episodes": 10,
+          "excluded_episode_ids": [
+            34
+          ]
+        },
+        "modality": [
+          "Koch screwdriver follower joint-position and screwdriver-velocity actions/states",
+          "screwdriver, side and top RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/jackvial/screwdriver_attach_orange_panel_cleaned_v2"
+      },
+      {
+        "name": "lerobot_v3_peg_insertion",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/lerobot_v3_peg_insertion",
+        "bytes": 1557779,
+        "gb": 0.0016,
+        "files": 29,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "lerobot_codebase_version": "v3.0",
+          "episodes": 58,
+          "frames": 812,
+          "frames_per_episode": 14,
+          "fps": 5,
+          "source_files": 9,
+          "h264_video_streams": 2,
+          "action_dimensions": 7,
+          "state_dimensions": 14
+        },
+        "modality": [
+          "short simulated peg-insertion action/state clips",
+          "scene and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/lukasskellijs/assembly-peg-insertion"
+      },
+      {
+        "name": "libero_10",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_10",
+        "bytes": 13730615780,
+        "gb": 13.7306,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "libero_10_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_10_official",
+        "bytes": 13730615780,
+        "gb": 13.7306,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "suite": "LIBERO-10",
+          "tasks": 10,
+          "episodes": 500,
+          "steps": 138090,
+          "action_dimensions": 7,
+          "rgb_views": 2,
+          "control_frequency_hz": 20,
+          "local_train": 450,
+          "local_validation": 50
+        },
+        "modality": [
+          "simulated Panda teleoperation actions",
+          "robot and simulator states",
+          "agent and wrist RGB",
+          "language instructions and task BDDL references"
+        ],
+        "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets"
+      },
+      {
+        "name": "libero_90",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_90",
+        "bytes": 66658179591,
+        "gb": 66.6582,
+        "files": 98,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "libero_90_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_90_official",
+        "bytes": 66658179591,
+        "gb": 66.6582,
+        "files": 98,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "suite": "LIBERO-90",
+          "tasks": 90,
+          "episodes": 4500,
+          "steps": 669043,
+          "action_dimensions": 7,
+          "rgb_views": 2,
+          "control_frequency_hz": 20,
+          "local_train": 4050,
+          "local_validation": 450
+        },
+        "modality": [
+          "simulated Panda teleoperation actions",
+          "robot and simulator states",
+          "agent and wrist RGB",
+          "language instructions and task BDDL references"
+        ],
+        "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets"
+      },
+      {
+        "name": "libero_goal",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_goal",
+        "bytes": 6373118623,
+        "gb": 6.3731,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "libero_goal_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_goal_official",
+        "bytes": 6373118623,
+        "gb": 6.3731,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "suite": "LIBERO-GOAL",
+          "tasks": 10,
+          "episodes": 500,
+          "steps": 63728,
+          "action_dimensions": 7,
+          "rgb_views": 2,
+          "control_frequency_hz": 20,
+          "local_train": 450,
+          "local_validation": 50
+        },
+        "modality": [
+          "simulated Panda teleoperation actions",
+          "robot and simulator states",
+          "agent and wrist RGB",
+          "language instructions and task BDDL references"
+        ],
+        "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets"
+      },
+      {
+        "name": "libero_object",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_object",
+        "bytes": 7444090831,
+        "gb": 7.4441,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "libero_object_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_object_official",
+        "bytes": 7444090831,
+        "gb": 7.4441,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "suite": "LIBERO-OBJECT",
+          "tasks": 10,
+          "episodes": 500,
+          "steps": 74507,
+          "action_dimensions": 7,
+          "rgb_views": 2,
+          "control_frequency_hz": 20,
+          "local_train": 450,
+          "local_validation": 50
+        },
+        "modality": [
+          "simulated Panda teleoperation actions",
+          "robot and simulator states",
+          "agent and wrist RGB",
+          "language instructions and task BDDL references"
+        ],
+        "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets"
+      },
+      {
+        "name": "libero_spatial",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_spatial",
+        "bytes": 6237058103,
+        "gb": 6.2371,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "libero_spatial_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/libero_spatial_official",
+        "bytes": 6237058103,
+        "gb": 6.2371,
+        "files": 11,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "suite": "LIBERO-SPATIAL",
+          "tasks": 10,
+          "episodes": 500,
+          "steps": 62250,
+          "action_dimensions": 7,
+          "rgb_views": 2,
+          "control_frequency_hz": 20,
+          "local_train": 450,
+          "local_validation": 50
+        },
+        "modality": [
+          "simulated Panda teleoperation actions",
+          "robot and simulator states",
+          "agent and wrist RGB",
+          "language instructions and task BDDL references"
+        ],
+        "source_url": "https://huggingface.co/datasets/yifengzhu-hf/LIBERO-datasets"
+      },
+      {
+        "name": "maniskill_demos",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/maniskill_demos",
+        "bytes": 187776777,
+        "gb": 0.1878,
+        "files": 13,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {},
+        "modality": [
+          "simulator actions",
+          "simulator states",
+          "limited sample videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/haosulab/ManiSkill_Demonstrations/tree/main/demos"
+      },
+      {
+        "name": "maniskill_recovery_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/maniskill_recovery_full",
+        "bytes": 14818553982,
+        "gb": 14.8186,
+        "files": 278,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "insert the peg in the hole",
+          "episodes": 269,
+          "frames": 89338,
+          "fps": 10,
+          "rgb_views": 2,
+          "image_size": [
+            256,
+            256
+          ],
+          "action_dimensions": 7,
+          "state_dimensions": 8
+        },
+        "modality": [
+          "Panda ManiSkill state/actions",
+          "two embedded 256x256 RGB views",
+          "per-episode Parquet"
+        ],
+        "source_url": "https://huggingface.co/datasets/rechim25/maniskill_peginsertionside_with_recovery"
+      },
+      {
+        "name": "maniskill_recovery_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/maniskill_recovery_sample",
+        "bytes": 50940485,
+        "gb": 0.0509,
+        "files": 2,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "mimicgen_nut_assembly_d0_224",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/mimicgen_nut_assembly_d0_224",
+        "bytes": 2052308523,
+        "gb": 2.0523,
+        "files": 29,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Place the square nut and the round nut onto their pegs.",
+          "robot": "Sawyer",
+          "episodes": 1000,
+          "frames": 358907,
+          "fps": 20,
+          "action_dimensions": 7,
+          "state_dimensions": 37,
+          "sim_state_dimensions": 45,
+          "rgb_views": 2,
+          "image_size": [
+            224,
+            224
+          ],
+          "terminal_positive_episodes": 1000,
+          "ever_positive_episodes": 1000,
+          "local_train": 900,
+          "local_validation": 100,
+          "local_train_frames": 322742,
+          "local_validation_frames": 36165
+        },
+        "modality": [
+          "MimicGen-derived LeRobot v3 actions and simulator states",
+          "agentview and eye-in-hand 224x224 AV1 RGB video",
+          "reward, done, success and simulator state fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/chomeed/mimicgen_nut_assembly_d0_224x224"
+      },
+      {
+        "name": "mimicgen_nut_ur5e_cross_embodiment",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/mimicgen_nut_ur5e_cross_embodiment",
+        "bytes": 901450146,
+        "gb": 0.9015,
+        "files": 17,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "pick up the nut and place it onto the peg",
+          "source_robot_type": "UR5e/Robotiq85Gripper",
+          "episodes": 500,
+          "frames": 181100,
+          "fps": 20,
+          "source_files": 13,
+          "av1_video_files": 5,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "joint_dimensions": 7,
+          "local_train": 450,
+          "local_validation": 50
+        },
+        "modality": [
+          "simulated UR5e end-effector action, joint/eef/gripper state",
+          "agent and wrist 256x256 RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/OliverHausdoerfer/demo_src_nut_assembly_task_D0_robot_UR5e_gripper_Robotiq85Gripper"
+      },
+      {
+        "name": "mimicgen_official",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/mimicgen_official",
+        "bytes": 24100217589,
+        "gb": 24.1002,
+        "files": 22,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "tasks": 4,
+          "core_variants": 10,
+          "human_source_episodes": 40,
+          "human_source_steps": 9969,
+          "generated_core_episodes": 10000,
+          "generated_core_steps": 2500116,
+          "core_terminal_positive_reward_episodes": 8434,
+          "core_ever_positive_reward_episodes": 9934,
+          "core_terminal_done_episodes": 10000,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "control_frequency_hz": 20
+        },
+        "modality": [
+          "human teleoperation source actions and simulator states",
+          "MimicGen-generated actions and simulator states",
+          "agent and wrist 84x84 RGB",
+          "source reward and done streams",
+          "embedded simulator model XML"
+        ],
+        "source_url": "https://huggingface.co/datasets/amandlek/mimicgen_datasets"
+      },
+      {
+        "name": "nut_assembly_square_teleop_v1",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/nut_assembly_square_teleop_v1",
+        "bytes": 11912643,
+        "gb": 0.0119,
+        "files": 49,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "NutAssemblySquare_Panda simulated teleoperation",
+          "episodes": 6,
+          "frames": 1324,
+          "fps": 20,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "state_dimensions": 9,
+          "valid_action_rows": 1318
+        },
+        "modality": [
+          "Panda Cartesian/gripper actions and end-effector states",
+          "third-person and wrist AV1 RGB video",
+          "source success, reward and validity flags"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/nut-assembly-square-teleop-v1"
+      },
+      {
+        "name": "peg_insertion_outcome_pair",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/peg_insertion_outcome_pair",
+        "bytes": 145031713,
+        "gb": 0.145,
+        "files": 22,
+        "tags": [
+          "intervention_recovery"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "named_success_episodes": 500,
+          "named_failure_episodes": 500,
+          "success_frames": 12729,
+          "failure_frames": 21500,
+          "fps": 30,
+          "rgb_views_per_source": 2,
+          "action_dimensions": 6,
+          "state_dimensions": 19,
+          "local_train_per_source": 400,
+          "local_validation_per_source": 100
+        },
+        "modality": [
+          "simulated 6-D actions and 19-D states",
+          "front and wrist AV1 RGB video",
+          "continuous reward and terminal done flags"
+        ],
+        "source_url": ""
+      },
+      {
+        "name": "real_assembly_plane_franka",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/real_assembly_plane_franka",
+        "bytes": 366253499,
+        "gb": 0.3663,
+        "files": 161,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Assemble of the lower body with the wing bottom.",
+          "episodes": 50,
+          "frames": 16260,
+          "fps": 10,
+          "rgb_views": 2,
+          "image_resolution": [
+            1280,
+            720
+          ],
+          "action_dimensions": 8,
+          "state_dimensions": 8,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "recorded Franka joint/gripper actions and states",
+          "side and wrist H.264 RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/lirislab/real_assembly_plane_franka"
+      },
+      {
+        "name": "reassemble_lerobot_subset",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reassemble_lerobot_subset",
+        "bytes": 641628227,
+        "gb": 0.6416,
+        "files": 14,
+        "tags": [
+          "force_torque"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "selected_hand_view_episodes": 6,
+          "selected_complete_four_view_episodes": 2,
+          "selected_hand_view_frames": 73501,
+          "selected_complete_four_view_frames": 15466,
+          "official_train_selected": 5,
+          "official_test_selected": 1,
+          "audio_files": 0,
+          "raw_event_files": 0
+        },
+        "modality": [
+          "real-robot assembly video",
+          "derived next-pose/gripper targets",
+          "30-fps robot state and force/torque",
+          "high-level segment labels"
+        ],
+        "source_url": "https://huggingface.co/datasets/robot-lev/reassemble"
+      },
+      {
+        "name": "reassemble_official_multimodal",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reassemble_official_multimodal",
+        "bytes": 12269392570,
+        "gb": 12.2694,
+        "files": 163,
+        "tags": [
+          "force_torque"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "recordings": 6,
+          "official_train": 5,
+          "official_test": 1,
+          "hand_frames": 68218,
+          "hama1_frames": 74526,
+          "hama2_frames": 74528,
+          "event_camera_frames": 18598,
+          "raw_events": 312242121,
+          "high_level_segments": 211,
+          "high_level_success_flags": 175,
+          "low_level_segments": 452,
+          "pose_json_files": 153
+        },
+        "modality": [
+          "original real-robot assembly video from four cameras",
+          "three audio streams",
+          "raw event stream",
+          "high-rate robot state and force/torque",
+          "timestamped action-segment annotations",
+          "source camera/object poses"
+        ],
+        "source_url": "https://researchdata.tuwien.ac.at/records/0ewrv-8cb44"
+      },
+      {
+        "name": "reboot26_m12_fastener_install_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reboot26_m12_fastener_install_full",
+        "bytes": 34001120495,
+        "gb": 34.0011,
+        "files": 83,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "fasten M12 fastener on M12 threads",
+          "episodes": 60,
+          "frames": 53864,
+          "source_episodes": 60,
+          "source_frames": 53864,
+          "fps": 30,
+          "rgb_views": 4,
+          "depth_views": 4,
+          "action_dimensions": 14,
+          "state_dimensions": 14
+        },
+        "modality": [
+          "bi_widowxai_follower_robot dual-arm joint actions and states",
+          "four 640x480 RGB videos",
+          "four 480x640 uint16 depth PNG streams",
+          "task and episode metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/REBOOT26/M12-fastener_install"
+      },
+      {
+        "name": "reboot26_m12_fastener_install_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reboot26_m12_fastener_install_sample",
+        "bytes": 524211958,
+        "gb": 0.5242,
+        "files": 11,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "reboot26_m12_fastener_remove_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reboot26_m12_fastener_remove_full",
+        "bytes": 34207582212,
+        "gb": 34.2076,
+        "files": 83,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "unfasten M12 fastener and place in container",
+          "episodes": 60,
+          "frames": 53873,
+          "source_episodes": 60,
+          "source_frames": 53873,
+          "fps": 30,
+          "rgb_views": 4,
+          "depth_views": 4,
+          "action_dimensions": 14,
+          "state_dimensions": 14
+        },
+        "modality": [
+          "bi_widowxai_follower_robot dual-arm joint actions and states",
+          "four 640x480 RGB videos",
+          "four 480x640 uint16 depth PNG streams",
+          "task and episode metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/REBOOT26/M12-fastener_remove"
+      },
+      {
+        "name": "reboot26_m12_fastener_remove_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/reboot26_m12_fastener_remove_sample",
+        "bytes": 540621187,
+        "gb": 0.5406,
+        "files": 11,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "rlinf_maniskill_peg_joint_vision",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/rlinf_maniskill_peg_joint_vision",
+        "bytes": 19646541818,
+        "gb": 19.6465,
+        "files": 1447,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "PegInsertionSideWideClearance-v1 simulated insertion",
+          "episodes": 400,
+          "frames": 28681,
+          "fps": 10,
+          "rgb_views": 2,
+          "action_dimensions": 8,
+          "state_dimensions": 9
+        },
+        "modality": [
+          "third-person and wrist 384x384 PNG in per-episode Parquet",
+          "Panda joint-delta actions and joint states",
+          "one instruction in task metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/RLinf/rlt-maniskill-PegInsertionSide-v1-400-succ"
+      },
+      {
+        "name": "robomimic_square",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_square",
+        "bytes": 243456490,
+        "gb": 0.2435,
+        "files": 4,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "environment": "NutAssemblySquare",
+          "environment_version": "1.5.1",
+          "robot": "Panda",
+          "action_dimensions": 7,
+          "ph_episodes": 200,
+          "ph_steps": 30154,
+          "mh_episodes": 300,
+          "mh_steps": 80731,
+          "source_records": 500,
+          "cross_cohort_exact_duplicates": 50,
+          "union_unique_episodes": 450,
+          "union_unique_steps": 103188,
+          "combined_train_steps": 92924,
+          "combined_validation_steps": 10264,
+          "video_files": 0
+        },
+        "modality": [
+          "simulated human actions",
+          "simulator states",
+          "processed low-dimensional observations"
+        ],
+        "source_url": "https://huggingface.co/datasets/amandlek/robomimic/tree/74fa018461f479cd9fd15b924a16103012096203/v1.5/square"
+      },
+      {
+        "name": "robomimic_square_mh_image_lerobot",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_square_mh_image_lerobot",
+        "bytes": 199403511,
+        "gb": 0.1994,
+        "files": 1841,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "environment": "NutAssemblySquare",
+          "robot": "Panda",
+          "episodes": 300,
+          "steps": 80731,
+          "video_files": 600,
+          "rgb_views": 2,
+          "image_size": [
+            84,
+            84
+          ],
+          "fps": 20,
+          "source_train": 270,
+          "source_valid": 30,
+          "overlap_with_ph": 50,
+          "union_unique_episodes": 450,
+          "union_unique_steps": 103188,
+          "combined_train": 405,
+          "combined_train_steps": 92924,
+          "combined_validation": 45,
+          "combined_validation_steps": 10264
+        },
+        "modality": [
+          "simulated Panda actions",
+          "9-D end-effector and gripper state",
+          "agent and wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/robomimic-mh-square-image"
+      },
+      {
+        "name": "robomimic_square_ph_image_lerobot",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_square_ph_image_lerobot",
+        "bytes": 75835421,
+        "gb": 0.0758,
+        "files": 1241,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "environment": "NutAssemblySquare",
+          "robot": "Panda",
+          "episodes": 200,
+          "steps": 30154,
+          "video_files": 400,
+          "rgb_views": 2,
+          "image_size": [
+            84,
+            84
+          ],
+          "fps": 20,
+          "source_train": 180,
+          "source_valid": 20,
+          "new_independent_episodes": 0
+        },
+        "modality": [
+          "simulated Panda actions",
+          "9-D end-effector and gripper state",
+          "agent and wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/robomimic-ph-square-image"
+      },
+      {
+        "name": "robomimic_tool_hang",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_tool_hang",
+        "bytes": 359773040,
+        "gb": 0.3598,
+        "files": 2,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "environment": "ToolHang",
+          "environment_version": "1.5.1",
+          "robot": "Panda",
+          "control_frequency_hz": 20,
+          "action_dimensions": 7,
+          "episodes": 200,
+          "steps": 95962,
+          "source_train": 180,
+          "source_valid": 20,
+          "video_files": 0
+        },
+        "modality": [
+          "simulated human teleoperation actions",
+          "simulator states",
+          "processed low-dimensional observations",
+          "source train and validation masks"
+        ],
+        "source_url": "https://huggingface.co/datasets/amandlek/robomimic/tree/74fa018461f479cd9fd15b924a16103012096203/v1.5/tool_hang/ph"
+      },
+      {
+        "name": "robomimic_tool_hang_lerobot",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_tool_hang_lerobot",
+        "bytes": 151868670,
+        "gb": 0.1519,
+        "files": 606,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "episodes": 200,
+          "steps": 95962,
+          "parquet_files": 200,
+          "videos": 400,
+          "rgb_views": 2,
+          "image_height": 84,
+          "image_width": 84,
+          "fps": 20,
+          "source_train": 180,
+          "source_valid": 20
+        },
+        "modality": [
+          "converted 7-D simulated Panda actions",
+          "converted 9-D end-effector/gripper state",
+          "agent and wrist RGB video",
+          "episode metadata"
+        ],
+        "source_url": "https://huggingface.co/datasets/ankile/robomimic-ph-tool-hang-image"
+      },
+      {
+        "name": "robomimic_tool_hang_purewater_240",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_tool_hang_purewater_240",
+        "bytes": 475444276,
+        "gb": 0.4754,
+        "files": 13,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "environment": "ToolHang",
+          "environment_version": "1.5.2",
+          "robot": "Panda",
+          "control_frequency_hz": 20,
+          "action_dimensions": 7,
+          "state_dimensions": 9,
+          "episodes": 200,
+          "steps": 94591,
+          "parquet_files": 1,
+          "video_files": 3,
+          "rgb_views": 2,
+          "image_size": [
+            240,
+            240
+          ],
+          "video_codec": "AV1",
+          "source_terminal_success_episodes": 200,
+          "source_terminal_reward_episodes": 200
+        },
+        "modality": [
+          "converted 7-D simulated Panda OSC_POSE actions",
+          "9-D end-effector and gripper state",
+          "240x240 eye-in-hand and side-view RGB video",
+          "source done, reward and success fields"
+        ],
+        "source_url": "https://huggingface.co/datasets/purewater-TRI/robomimic_tool_hang"
+      },
+      {
+        "name": "robomimic_tool_hang_real_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_tool_hang_real_full",
+        "bytes": 651,
+        "gb": 0.0,
+        "files": 1,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "robomimic_tool_hang_real_subset",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robomimic_tool_hang_real_subset",
+        "bytes": 53800248,
+        "gb": 0.0538,
+        "files": 4,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Tool Hang Real",
+          "episodes": 200,
+          "frames": 88493,
+          "source_train": 180,
+          "source_valid": 20,
+          "action_dimensions": 7,
+          "source_terminal_positive_reward_episodes": 200,
+          "intervention_flag_frames": 0,
+          "states_rows": 0,
+          "rgb_frames_in_training_hdf5": 0
+        },
+        "modality": [
+          "real-robot 7-D actions",
+          "joint and end-effector low-dimensional observations",
+          "source reward, done and acting flags",
+          "sampled dual-view RGB preview only"
+        ],
+        "source_url": "http://downloads.cs.stanford.edu/downloads/rt_benchmark/tool_hang_real/ph/demo.hdf5"
+      },
+      {
+        "name": "robotwin2_demo_clean",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robotwin2_demo_clean",
+        "bytes": 7335410880,
+        "gb": 7.3354,
+        "files": 919,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task_config": "demo_clean",
+          "embodiment": "aloha_agilex",
+          "tasks": 6,
+          "episodes": 300,
+          "steps": 71705,
+          "trajectory_frequency_hz": 15,
+          "rgb_views": 4,
+          "preview_mp4_files": 300,
+          "local_train": 270,
+          "local_validation": 30
+        },
+        "modality": [
+          "simulated dual-arm action and robot state",
+          "four encoded RGB camera streams with calibration",
+          "language instructions and scene metadata",
+          "separate preview videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0"
+      },
+      {
+        "name": "robotwin2_franka_clean",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robotwin2_franka_clean",
+        "bytes": 2686744940,
+        "gb": 2.6867,
+        "files": 408,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "hanging_mug",
+          "source_embodiment": "franka",
+          "episodes": 50,
+          "steps": 11796,
+          "action_dimensions": 16,
+          "rgb_views": 4,
+          "preview_mp4_files": 50,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated dual-arm joint actions and end poses",
+          "four encoded RGB streams and camera calibration",
+          "alternative task-language descriptions and scene metadata",
+          "separate preview videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/TianxingChen/RoboTwin2.0"
+      },
+      {
+        "name": "robust_assembly_aklab_one_leg_low",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robust_assembly_aklab_one_leg_low",
+        "bytes": 4560572997,
+        "gb": 4.5606,
+        "files": 2,
+        "tags": [
+          "force_torque",
+          "tactile"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "one_leg furniture assembly",
+          "episodes": 100,
+          "steps": 48614,
+          "source_success_episodes": 100,
+          "source_failure_episodes": 0,
+          "rgb_views": 2,
+          "tactile_rgb_views": 2,
+          "tactile_depth_views": 2,
+          "action_dimensions": 10,
+          "local_train_episodes": 90,
+          "local_validation_episodes": 10
+        },
+        "modality": [
+          "simulated one-leg furniture assembly actions and robot/part states",
+          "two RGB views",
+          "bilateral tactile RGB and depth",
+          "fingertip contact forces"
+        ],
+        "source_url": "https://huggingface.co/datasets/edwardjjj/robust-assembly-aklab"
+      },
+      {
+        "name": "robust_assembly_aklab_preview",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/robust_assembly_aklab_preview",
+        "bytes": 739,
+        "gb": 0.0,
+        "files": 1,
+        "tags": [
+          "tactile"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "rpwang_bimanual_insert_force_full",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/rpwang_bimanual_insert_force_full",
+        "bytes": 7949364425,
+        "gb": 7.9494,
+        "files": 907,
+        "tags": [
+          "force_torque",
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "bimanual tray-and-peg insertion",
+          "episodes": 854,
+          "frames": 265129,
+          "fps": 30,
+          "action_dimensions": 44,
+          "state_dimensions": 46,
+          "rgb_views": 3,
+          "force_label_files": 854,
+          "full_source_remote_bytes": 7949008445
+        },
+        "modality": [
+          "LeRobot v3 bimanual actions and states",
+          "three 640x640 AV1 RGB streams",
+          "per-episode force labels with finger force and wrist force/torque",
+          "frame-level insert_ok labels for all mirrored episodes"
+        ],
+        "source_url": "https://huggingface.co/datasets/rpwang/bimanual_assembly_insert_force_lerobot_mix854"
+      },
+      {
+        "name": "rpwang_bimanual_insert_force_sample",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/rpwang_bimanual_insert_force_sample",
+        "bytes": 8821351,
+        "gb": 0.0088,
+        "files": 8,
+        "tags": [
+          "force_torque",
+          "bimanual"
+        ],
+        "in_upstream_manifest": false,
+        "contents": {},
+        "modality": [],
+        "source_url": ""
+      },
+      {
+        "name": "saharjrb_assembling_task1",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/saharjrb_assembling_task1",
+        "bytes": 167630026,
+        "gb": 0.1676,
+        "files": 209,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "lower body and bottom wing assembly",
+          "episodes": 50,
+          "frames": 7382,
+          "fps": 10,
+          "source_files": 206,
+          "av1_video_files": 150,
+          "rgb_views": 3,
+          "action_dimensions": 8,
+          "state_dimensions": 7,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated Franka action and joint state",
+          "front, side and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/saharjrb/episodes_of_assembling_task_1"
+      },
+      {
+        "name": "saharjrb_assembling_task1_rnd",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/saharjrb_assembling_task1_rnd",
+        "bytes": 198003735,
+        "gb": 0.198,
+        "files": 621,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "lower body and bottom wing assembly",
+          "episodes": 50,
+          "frames": 7445,
+          "fps": 10,
+          "source_files": 206,
+          "av1_video_files": 150,
+          "rgb_views": 3,
+          "action_dimensions": 8,
+          "state_dimensions": 7,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated Franka action and joint state",
+          "front, side and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/saharjrb/episodes_assembling_task_1_rnd"
+      },
+      {
+        "name": "saharjrb_assembling_task3",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/saharjrb_assembling_task3",
+        "bytes": 210601032,
+        "gb": 0.2106,
+        "files": 621,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "lower body and bottom wing assembly",
+          "episodes": 50,
+          "frames": 7598,
+          "fps": 10,
+          "source_files": 206,
+          "av1_video_files": 150,
+          "rgb_views": 3,
+          "action_dimensions": 8,
+          "state_dimensions": 7,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated Franka action and joint state",
+          "front, side and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/saharjrb/episodes_task_3"
+      },
+      {
+        "name": "saharjrb_assembling_task3_new",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/saharjrb_assembling_task3_new",
+        "bytes": 233090850,
+        "gb": 0.2331,
+        "files": 621,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "lower body and bottom wing assembly",
+          "episodes": 50,
+          "frames": 8530,
+          "fps": 10,
+          "source_files": 206,
+          "av1_video_files": 150,
+          "rgb_views": 3,
+          "action_dimensions": 8,
+          "state_dimensions": 7,
+          "local_train": 45,
+          "local_validation": 5
+        },
+        "modality": [
+          "simulated Franka action and joint state",
+          "front, side and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/saharjrb/episodes_task_3_new"
+      },
+      {
+        "name": "sam_evt2_connector_insertion",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/sam_evt2_connector_insertion",
+        "bytes": 61100791,
+        "gb": 0.0611,
+        "files": 563,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "connector insertion with static left-side hold",
+          "episodes": 52,
+          "frames": 10035,
+          "aligned_episodes": 51,
+          "aligned_frames": 9834,
+          "local_train_episodes": 46,
+          "local_validation_episodes": 5,
+          "fps": 30,
+          "rgb_views": 4,
+          "action_dimensions": 14
+        },
+        "modality": [
+          "SAM EVT2 joint position actions and states",
+          "front, side and two wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/1g0rrr/demo_insert_connector1_center"
+      },
+      {
+        "name": "smolvla_peg_insertion_franka",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/smolvla_peg_insertion_franka",
+        "bytes": 10696699603,
+        "gb": 10.6967,
+        "files": 211,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "insert the peg in the hole",
+          "episodes": 200,
+          "frames": 71981,
+          "fps": 30,
+          "rgb_views": 2,
+          "image_resolution": [
+            256,
+            256
+          ],
+          "action_dimensions": 8,
+          "state_dimensions": 9,
+          "local_train": 180,
+          "local_validation": 20
+        },
+        "modality": [
+          "simulated joint actions and states",
+          "up and wrist RGB images embedded as PNG in Parquet"
+        ],
+        "source_url": "https://huggingface.co/datasets/Calvert0921/SmolVLA_PegInsertion_Franka"
+      },
+      {
+        "name": "so100_screw_lid_v0",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/so100_screw_lid_v0",
+        "bytes": 2543701733,
+        "gb": 2.5437,
+        "files": 349,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "jar lid seating and approximately half-turn thread engagement",
+          "episodes": 51,
+          "frames": 127642,
+          "fps": 30,
+          "rgb_views": 2,
+          "action_dimensions": 6,
+          "local_train_episodes": 46,
+          "local_validation_episodes": 5
+        },
+        "modality": [
+          "SO100 leader-follower teleoperation position actions and states",
+          "top and wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/Tomas0413/so100_screw_lid_v0"
+      },
+      {
+        "name": "so100_set_screw",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/so100_set_screw",
+        "bytes": 1521977906,
+        "gb": 1.522,
+        "files": 659,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "grab the screw and set it in the hole",
+          "episodes": 52,
+          "frames": 42264,
+          "fps": 30,
+          "rgb_views": 2,
+          "action_dimensions": 6,
+          "local_train_episodes": 46,
+          "local_validation_episodes": 6
+        },
+        "modality": [
+          "SO100 six-joint position actions and states",
+          "laptop and phone RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/mtitg/so100_set_screw"
+      },
+      {
+        "name": "so101_gear_assembly",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/so101_gear_assembly",
+        "bytes": 3594108199,
+        "gb": 3.5941,
+        "files": 965,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Assemble the gear into its original position",
+          "source_robot_type": "so101_follower",
+          "episodes": 100,
+          "frames": 114169,
+          "fps": 30,
+          "rgb_views": 2,
+          "action_dimensions": 6,
+          "state_dimensions": 6,
+          "local_train": 90,
+          "local_validation": 10
+        },
+        "modality": [
+          "real-world SO101 joint actions and states",
+          "side and wrist RGB videos"
+        ],
+        "source_url": "https://huggingface.co/datasets/ryotayagi/so101-gear-assembly-test0619_1"
+      },
+      {
+        "name": "trossen_aloha_static_peg_insertion",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/trossen_aloha_static_peg_insertion",
+        "bytes": 853678917,
+        "gb": 0.8537,
+        "files": 490,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "peg insertion",
+          "episodes": 60,
+          "frames": 24325,
+          "fps": 30,
+          "rgb_views": 4,
+          "image_size": [
+            640,
+            480
+          ],
+          "action_dimensions": 18,
+          "state_dimensions": 18,
+          "local_train": 54,
+          "local_validation": 6,
+          "local_train_frames": 21882,
+          "local_validation_frames": 2443,
+          "raw_video_mismatch_episode": 13,
+          "aligned_video_trimmed_episodes": [
+            13
+          ]
+        },
+        "modality": [
+          "LeRobot v1.6 ALOHA stationary peg-insertion demonstrations",
+          "18-D action and 18-D state",
+          "cam_high, cam_low, left-wrist and right-wrist 640x480 AV1 RGB"
+        ],
+        "source_url": "https://huggingface.co/datasets/TrossenRoboticsCommunity/aloha_static_peg_insertion"
+      },
+      {
+        "name": "trossen_logo_assembly",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/trossen_logo_assembly",
+        "bytes": 205231683,
+        "gb": 0.2052,
+        "files": 324,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Assemble the Trossen Robotics Logo.",
+          "source_robot_type": "aloha",
+          "episodes": 20,
+          "frames": 6528,
+          "fps": 30,
+          "rgb_views": 4,
+          "action_dimensions": 18,
+          "state_dimensions": 18,
+          "local_train": 18,
+          "local_validation": 2
+        },
+        "modality": [
+          "dual-arm action and state",
+          "high, low, left-wrist and right-wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/TrossenRoboticsCommunity/aloha_stationary_logo_assembly"
+      },
+      {
+        "name": "trossen_stationary_peg_insertion",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/trossen_stationary_peg_insertion",
+        "bytes": 1173417347,
+        "gb": 1.1734,
+        "files": 786,
+        "tags": [
+          "bimanual"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "Inserting peg in a hole",
+          "source_robot_type": "trossen_ai_stationary",
+          "episodes": 51,
+          "frames": 30395,
+          "fps": 30,
+          "source_files": 261,
+          "av1_video_files": 204,
+          "rgb_views": 4,
+          "action_dimensions": 14,
+          "state_dimensions": 14,
+          "local_train": 46,
+          "local_validation": 5
+        },
+        "modality": [
+          "dual-arm action and robot state",
+          "high, low, left-wrist and right-wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/TrossenRoboticsCommunity/trossen_ai_stationary_peg_insertion"
+      },
+      {
+        "name": "ur5e_nut_placement_eef",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/ur5e_nut_placement_eef",
+        "bytes": 1477733755,
+        "gb": 1.4777,
+        "files": 17,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "place the square nut on the square peg, then the round nut on the round peg",
+          "source_robot_type": "ur5e",
+          "episodes": 1000,
+          "frames": 361785,
+          "fps": 20,
+          "source_files": 14,
+          "av1_video_files": 7,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "state_dimensions": 7,
+          "local_train": 900,
+          "local_validation": 100
+        },
+        "modality": [
+          "simulated UR5e end-effector action and state",
+          "base and right-wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/ravtscheev/nut-assembly-ur5e-eef-eef"
+      },
+      {
+        "name": "ur5e_three_piece_assembly_eef",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/ur5e_three_piece_assembly_eef",
+        "bytes": 1241583528,
+        "gb": 1.2416,
+        "files": 18,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "insert the first piece into the base, then the second into the first",
+          "source_robot_type": "ur5e",
+          "episodes": 1000,
+          "frames": 339786,
+          "fps": 20,
+          "source_files": 14,
+          "av1_video_files": 7,
+          "rgb_views": 2,
+          "action_dimensions": 7,
+          "state_dimensions": 7,
+          "local_train": 900,
+          "local_validation": 100
+        },
+        "modality": [
+          "simulated UR5e end-effector action and state",
+          "base and right-wrist RGB video"
+        ],
+        "source_url": "https://huggingface.co/datasets/ravtscheev/three-piece-assembly-UR5e-eef-eef"
+      },
+      {
+        "name": "water_pump_assembly_v3",
+        "path": "<DATA_ROOT>/cad_datasets/assembly_benchmarks/water_pump_assembly_v3",
+        "bytes": 3293092830,
+        "gb": 3.2931,
+        "files": 151,
+        "tags": [
+          "single_arm_or_sim"
+        ],
+        "in_upstream_manifest": true,
+        "contents": {
+          "task": "four water-pump component placement subtasks",
+          "episodes": 129,
+          "frames": 78663,
+          "fps": 30,
+          "rgb_views": 2,
+          "action_dimensions": 6,
+          "task_episode_counts": {
+            "rubber_nrv_to_casing": 40,
+            "casing_nrv_to_casing": 37,
+            "casing_nrv_to_motor": 40,
+            "steel_case_to_motor": 12
+          }
+        },
+        "modality": [
+          "SO101 follower joint position actions and states",
+          "front and wrist AV1 video",
+          "four task texts"
+        ],
+        "source_url": "https://huggingface.co/datasets/Gokulavelan/Water-Pump-Assembly-v3"
+      }
+    ]
+  },
+  "newly_downloaded_hrc_corpus": {
+    "total_new_corpus_disk": {
+      "bytes": 8720174110,
+      "mb": 8720.174,
+      "gb": 8.7202,
+      "gib": 8.1213,
+      "files": 8324,
+      "top_exts": [
+        [
+          ".make",
+          1255
+        ],
+        [
+          ".cmake",
+          1179
+        ],
+        [
+          ".csv",
+          1128
+        ],
+        [
+          ".pkl",
+          1001
+        ],
+        [
+          ".py",
+          850
+        ],
+        [
+          ".npz",
+          398
+        ]
+      ]
+    },
+    "categories": {
+      "A_multi_human_collaboration": {
+        "core4d": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/A_multi_human_collaboration/core4d",
+          "source_url": "https://huggingface.co/datasets/leolyliu/CORE4D",
+          "code_url": "https://github.com/leolyliu/CORE4D-Instructions",
+          "disk": {
+            "bytes": 106480918,
+            "mb": 106.481,
+            "gb": 0.1065,
+            "gib": 0.0992,
+            "files": 347,
+            "top_exts": [
+              [
+                ".py",
+                203
+              ],
+              [
+                "<none>",
+                20
+              ],
+              [
+                ".md",
+                19
+              ],
+              [
+                ".yaml",
+                16
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".txt",
+                9
+              ]
+            ]
+          },
+          "real_sequences_labeled": 1041,
+          "action_label_top10": [
+            [
+              "move2_obs0",
+              101
+            ],
+            [
+              "move1_obs1",
+              101
+            ],
+            [
+              "move1_obs0",
+              98
+            ],
+            [
+              "move2_obs3",
+              97
+            ],
+            [
+              "move1_obs3",
+              96
+            ],
+            [
+              "move2_obs1",
+              93
+            ],
+            [
+              "pass1_obs3",
+              91
+            ],
+            [
+              "pass2_obs3",
+              90
+            ],
+            [
+              "rot",
+              53
+            ],
+            [
+              "join_obs0",
+              24
+            ]
+          ],
+          "object_3d_meshes_obj": 57,
+          "note_full_scale": "Full CORE4D on HF is ~1.18 TB (4D RGB-D + SMPL-X motions); downloaded all action labels (1,041 seqs), 57 3D object meshes, camera calibration & official toolkit."
+        },
+        "harmony4d": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/A_multi_human_collaboration/harmony4d",
+          "source_url": "https://huggingface.co/datasets/Voxel51/Harmony4D",
+          "code_url": "https://github.com/jyuntins/harmony4d",
+          "disk": {
+            "bytes": 23199402,
+            "mb": 23.199,
+            "gb": 0.0232,
+            "gib": 0.0216,
+            "files": 95,
+            "top_exts": [
+              [
+                ".pyc",
+                26
+              ],
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".py",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".md",
+                5
+              ],
+              [
+                ".sh",
+                5
+              ]
+            ]
+          },
+          "indexed_multiview_samples": 887,
+          "unique_sequences": 39,
+          "activities": {
+            "hugging": 29,
+            "grappling": 336,
+            "sword": 204,
+            "ballroom": 108,
+            "mma": 210
+          }
+        },
+        "hoi_m3": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/A_multi_human_collaboration/hoi_m3",
+          "source_url": "https://huggingface.co/datasets/JuzeZhang/HOI-M3",
+          "code_url": "https://github.com/Juzezhang/HOIM3_Toolbox",
+          "disk": {
+            "bytes": 30481604,
+            "mb": 30.482,
+            "gb": 0.0305,
+            "gib": 0.0284,
+            "files": 259,
+            "top_exts": [
+              [
+                ".sh",
+                108
+              ],
+              [
+                ".py",
+                100
+              ],
+              [
+                "<none>",
+                16
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".gif",
+                6
+              ],
+              [
+                ".md",
+                3
+              ]
+            ]
+          },
+          "note_full_scale": "Full HOI-M3 multi-view video archive on HF is ~5.85 TB (8,570 files); downloaded official HOIM3_Toolbox & repo metadata."
+        },
+        "chi3d_tools": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/A_multi_human_collaboration/chi3d_tools",
+          "source_url": "https://ci3d.imar.ro/download",
+          "code_url": "https://github.com/sminchisescu-research/imar_vision_datasets_tools",
+          "access_gate": "Full CHI3D data requires official registration/login at ci3d.imar.ro/download (strictly respected; toolkit only downloaded).",
+          "disk": {
+            "bytes": 42581049,
+            "mb": 42.581,
+            "gb": 0.0426,
+            "gib": 0.0397,
+            "files": 53,
+            "top_exts": [
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".py",
+                6
+              ],
+              [
+                ".ipynb",
+                5
+              ],
+              [
+                ".png",
+                5
+              ],
+              [
+                ".gif",
+                2
+              ]
+            ]
+          }
+        },
+        "mh2ho_sequential_handovers": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/A_multi_human_collaboration/mh2ho_sequential_handovers",
+          "source_url": "https://zenodo.org/records/7895500",
+          "doi": "10.5281/zenodo.7895500",
+          "disk": {
+            "bytes": 6746,
+            "mb": 0.007,
+            "gb": 0.0,
+            "gib": 0.0,
+            "files": 3,
+            "top_exts": [
+              [
+                ".csv",
+                1
+              ],
+              [
+                ".txt",
+                1
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "participants": 24,
+          "pairs": 12,
+          "full_corpus_handovers": 1440,
+          "anthropometry_summary": {
+            "Height": {
+              "mean": 1.68,
+              "std": 0.08
+            },
+            "Weight": {
+              "mean": 67.33,
+              "std": 18.7
+            },
+            "Arm Span": {
+              "mean": 1.64,
+              "std": 0.11
+            },
+            "Waistline Height": {
+              "mean": 1.03,
+              "std": 0.08
+            }
+          }
+        }
+      },
+      "B_hri_handover_comanipulation": {
+        "kth_rpl_handovers": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/kth_rpl_handovers",
+          "source_url": "https://github.com/KTH-RPL/handovers_dataset",
+          "disk": {
+            "bytes": 2664369891,
+            "mb": 2664.37,
+            "gb": 2.6644,
+            "gib": 2.4814,
+            "files": 101,
+            "top_exts": [
+              [
+                ".csv",
+                30
+              ],
+              [
+                ".zip",
+                25
+              ],
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".txt",
+                4
+              ],
+              [
+                ".promisor",
+                3
+              ]
+            ]
+          },
+          "disk_working_tree": {
+            "bytes": 1335373630,
+            "mb": 1335.374,
+            "gb": 1.3354,
+            "gib": 1.2437,
+            "files": 61,
+            "top_exts": [
+              [
+                ".csv",
+                30
+              ],
+              [
+                ".zip",
+                25
+              ],
+              [
+                ".txt",
+                4
+              ],
+              [
+                ".md",
+                1
+              ],
+              [
+                "<none>",
+                1
+              ]
+            ]
+          },
+          "downloaded_zip_sets": 24,
+          "total_handovers_pair1_pair2": 1349,
+          "by_setting": {
+            "Setting1_Normal_0p8kg": {
+              "total_handovers": 459,
+              "sampled_for_wrench_stats": 80,
+              "mean_frames_at_120hz": 801.0,
+              "mean_duration_s": 6.67,
+              "interaction_F_peak_N_mean": 5.57,
+              "interaction_F_peak_N_p95": 6.46,
+              "interaction_T_peak_Nm_mean": 0.23,
+              "giver_F_peak_N_mean": 26.9,
+              "taker_F_peak_N_mean": 27.45
+            },
+            "Setting2_Heavy_1p8kg": {
+              "total_handovers": 438,
+              "sampled_for_wrench_stats": 80,
+              "mean_frames_at_120hz": 801.0,
+              "mean_duration_s": 6.67,
+              "interaction_F_peak_N_mean": 10.91,
+              "interaction_F_peak_N_p95": 12.26,
+              "interaction_T_peak_Nm_mean": 0.436,
+              "giver_F_peak_N_mean": 38.33,
+              "taker_F_peak_N_mean": 35.68
+            },
+            "Setting3_VisionImpaired_0p8kg": {
+              "total_handovers": 452,
+              "sampled_for_wrench_stats": 80,
+              "mean_frames_at_120hz": 801.0,
+              "mean_duration_s": 6.67,
+              "interaction_F_peak_N_mean": 5.57,
+              "interaction_F_peak_N_p95": 6.85,
+              "interaction_T_peak_Nm_mean": 0.248,
+              "giver_F_peak_N_mean": 24.91,
+              "taker_F_peak_N_mean": 24.06
+            }
+          }
+        },
+        "comfi_industrial_hrc": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/comfi_industrial_hrc",
+          "source_url": "https://zenodo.org/records/18163808",
+          "doi": "10.5281/zenodo.18163808",
+          "disk": {
+            "bytes": 1308024518,
+            "mb": 1308.025,
+            "gb": 1.308,
+            "gib": 1.2182,
+            "files": 4,
+            "top_exts": [
+              [
+                ".zip",
+                3
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "scaled_human_urdfs": 18,
+          "forces_archive": {
+            "csv_files": 720,
+            "uncompressed_gb": 2.708,
+            "unique_subjects": 18,
+            "unique_tasks": 20,
+            "top_tasks": [
+              [
+                "Crouching",
+                36
+              ],
+              [
+                "Hammering",
+                36
+              ],
+              [
+                "HammeringSat",
+                36
+              ],
+              [
+                "Jumping",
+                36
+              ],
+              [
+                "Lifting",
+                36
+              ],
+              [
+                "Lower",
+                36
+              ],
+              [
+                "Picking",
+                36
+              ],
+              [
+                "Polishing",
+                36
+              ],
+              [
+                "PolishingSat",
+                36
+              ],
+              [
+                "QuickLifting",
+                36
+              ],
+              [
+                "RobotPolishing",
+                36
+              ],
+              [
+                "RobotWelding",
+                36
+              ]
+            ],
+            "sampled_files": 20,
+            "sampled_rows": 43180,
+            "sensix1_workstation_F_N": {
+              "mean": 50.93,
+              "p95": 87.91,
+              "max": 988.09
+            },
+            "sensix2_grf_abs_Fz_N": {
+              "mean": 185.25,
+              "p95": 725.64
+            }
+          },
+          "robot_archive": {
+            "csv_files": 54,
+            "aligned_csv_files": 36,
+            "uncompressed_mb": 39.53,
+            "robot_model": "Franka Emika Panda (7-DoF joint pos/vel/torque)",
+            "sampled_aligned_files": 12,
+            "sampled_rows": 26907,
+            "joint_torque_l2_Nm": {
+              "mean": 37.48,
+              "p95": 50.75,
+              "max": 59.22
+            },
+            "joint_vel_l2_rad_s": {
+              "mean": 0.419,
+              "p95": 1.19,
+              "max": 2.566
+            }
+          }
+        },
+        "cini_scirobotics2021_signal_timing": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/cini_scirobotics2021_signal_timing",
+          "source_url": "https://zenodo.org/records/5235712",
+          "doi": "10.5281/zenodo.5235712",
+          "paper_doi": "10.1126/scirobotics.abg1308",
+          "disk": {
+            "bytes": 386863467,
+            "mb": 386.863,
+            "gb": 0.3869,
+            "gib": 0.3603,
+            "files": 5,
+            "top_exts": [
+              [
+                ".mat",
+                3
+              ],
+              [
+                ".zip",
+                1
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "FB_Results_All_timing_clear_shape": [
+            11,
+            204
+          ],
+          "Sbj_4_top_keys": [
+            "Sbj_part"
+          ],
+          "Sbj_4_structure": {
+            "Sbj_part": [
+              1,
+              1
+            ]
+          }
+        },
+        "kuka_lwr_collision_vs_contact": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/kuka_lwr_collision_vs_contact",
+          "source_url": "https://zenodo.org/records/6461868",
+          "doi": "10.5281/zenodo.6461868",
+          "disk": {
+            "bytes": 792537356,
+            "mb": 792.537,
+            "gb": 0.7925,
+            "gib": 0.7381,
+            "files": 8,
+            "top_exts": [
+              [
+                ".csv",
+                6
+              ],
+              [
+                ".json",
+                1
+              ],
+              [
+                ".md",
+                1
+              ]
+            ]
+          },
+          "sampling_hz": 1000,
+          "window_samples": 1024,
+          "joints": {
+            "cls_joint_1": {
+              "windows": 6960,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 2.208,
+              "peak_abs_torque_Nm_p95": 4.945,
+              "peak_abs_torque_Nm_max": 12.933,
+              "max_dtau_dt_Nm_s_mean": 591.9,
+              "max_dtau_dt_Nm_s_p95": 1555.9
+            },
+            "cls_joint_2": {
+              "windows": 6960,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 3.901,
+              "peak_abs_torque_Nm_p95": 7.989,
+              "peak_abs_torque_Nm_max": 18.287,
+              "max_dtau_dt_Nm_s_mean": 1242.6,
+              "max_dtau_dt_Nm_s_p95": 2547.4
+            },
+            "cls_joint_4": {
+              "windows": 6960,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 1.933,
+              "peak_abs_torque_Nm_p95": 4.106,
+              "peak_abs_torque_Nm_max": 8.726,
+              "max_dtau_dt_Nm_s_mean": 509.1,
+              "max_dtau_dt_Nm_s_p95": 1085.5
+            },
+            "ctc_joint_1": {
+              "windows": 7583,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 4.918,
+              "peak_abs_torque_Nm_p95": 12.618,
+              "peak_abs_torque_Nm_max": 21.677,
+              "max_dtau_dt_Nm_s_mean": 276.0,
+              "max_dtau_dt_Nm_s_p95": 672.6
+            },
+            "ctc_joint_2": {
+              "windows": 7583,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 6.823,
+              "peak_abs_torque_Nm_p95": 14.714,
+              "peak_abs_torque_Nm_max": 28.309,
+              "max_dtau_dt_Nm_s_mean": 492.1,
+              "max_dtau_dt_Nm_s_p95": 1131.6
+            },
+            "ctc_joint_4": {
+              "windows": 7583,
+              "samples_per_window": 1024,
+              "peak_abs_torque_Nm_mean": 4.722,
+              "peak_abs_torque_Nm_p95": 9.198,
+              "peak_abs_torque_Nm_max": 18.46,
+              "max_dtau_dt_Nm_s_mean": 225.5,
+              "max_dtau_dt_Nm_s_p95": 448.9
+            }
+          }
+        },
+        "dynamic_handover_dataset": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/dynamic_handover_dataset",
+          "source_url": "https://github.com/hyeonseong-kim98/dynamic_handover_dataset",
+          "disk": {
+            "bytes": 642627578,
+            "mb": 642.628,
+            "gb": 0.6426,
+            "gib": 0.5985,
+            "files": 1217,
+            "top_exts": [
+              [
+                ".pkl",
+                1000
+              ],
+              [
+                ".obj",
+                110
+              ],
+              [
+                ".pyc",
+                21
+              ],
+              [
+                ".xml",
+                19
+              ],
+              [
+                "<none>",
+                17
+              ],
+              [
+                ".sample",
+                14
+              ]
+            ]
+          },
+          "episodes": 1000,
+          "normal_episodes": 900,
+          "variation_episodes": 100,
+          "total_frames": 129926,
+          "joints_per_human": 34,
+          "mean_frames_per_ep": 129.9,
+          "min_centroid_dist_m": {
+            "mean": 0.889,
+            "p05": 0.71,
+            "p95": 1.065
+          },
+          "min_inter_body_joint_dist_m": {
+            "mean": 0.065,
+            "p05": 0.017
+          },
+          "mean_obj_disp_per_frame_m": 0.0172
+        },
+        "force_dataset_3dv": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/force_dataset_3dv",
+          "source_url": "https://github.com/xz6014/FORCE_dataset",
+          "disk": {
+            "bytes": 583747017,
+            "mb": 583.747,
+            "gb": 0.5837,
+            "gib": 0.5437,
+            "files": 449,
+            "top_exts": [
+              [
+                ".npz",
+                398
+              ],
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".ply",
+                6
+              ],
+              [
+                ".txt",
+                6
+              ],
+              [
+                ".py",
+                4
+              ]
+            ]
+          },
+          "npz_sequences": 398,
+          "total_smplh_frames": 467378,
+          "smpl_pose_dim": 156,
+          "mean_obj_path_len_m": 4.879,
+          "resistance_weight_counts": {
+            "0": 164,
+            "5": 68,
+            "10": 78,
+            "15": 82,
+            "20": 21,
+            "25": 42,
+            "30": 84
+          },
+          "hand_usage_counts": {
+            "L": 107,
+            "B": 360,
+            "R": 72
+          }
+        },
+        "birl_ipromp_handover": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/birl_ipromp_handover",
+          "source_url": "https://github.com/birlrobotics/birl_ipromp_data",
+          "disk": {
+            "bytes": 325561779,
+            "mb": 325.562,
+            "gb": 0.3256,
+            "gib": 0.3032,
+            "files": 673,
+            "top_exts": [
+              [
+                ".bag",
+                322
+              ],
+              [
+                ".csv",
+                322
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                "<none>",
+                12
+              ],
+              [
+                ".idx",
+                1
+              ],
+              [
+                ".pack",
+                1
+              ]
+            ]
+          },
+          "csv_trials": 322,
+          "rosbag_trials": 322,
+          "total_csv_rows": 41983,
+          "columns_per_csv": 335,
+          "human_emg_channels": 8
+        },
+        "phri_force_myography": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/phri_force_myography",
+          "source_url": "https://zenodo.org/records/6632020",
+          "doi": "10.5281/zenodo.6632020",
+          "disk": {
+            "bytes": 47910362,
+            "mb": 47.91,
+            "gb": 0.0479,
+            "gib": 0.0446,
+            "files": 347,
+            "top_exts": [
+              [
+                ".csv",
+                346
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "csv_trials": 346,
+          "total_rows": 184333,
+          "by_device": {
+            "BiaxialStage": 306,
+            "Manipulator": 40
+          },
+          "by_interaction_dim": {
+            "1D": 135,
+            "2D": 201,
+            "3D": 10
+          }
+        },
+        "mobile_comanipulation": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/mobile_comanipulation",
+          "source_url": "https://zenodo.org/records/5163197",
+          "doi": "10.5281/zenodo.5163197",
+          "disk": {
+            "bytes": 166159,
+            "mb": 0.166,
+            "gb": 0.0002,
+            "gib": 0.0002,
+            "files": 21,
+            "top_exts": [
+              [
+                ".csv",
+                20
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "csv_trials": 20,
+          "total_rows": 7503,
+          "trajectory_deviation_mean": 0.1391,
+          "trajectory_deviation_p95": 0.3258
+        },
+        "soft_material_comanipulation": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/soft_material_comanipulation",
+          "source_url": "https://zenodo.org/records/6380409",
+          "doi": "10.5281/zenodo.6380409",
+          "disk": {
+            "bytes": 86705,
+            "mb": 0.087,
+            "gb": 0.0001,
+            "gib": 0.0001,
+            "files": 4,
+            "top_exts": [
+              [
+                ".csv",
+                3
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "csv_trials": 3,
+          "total_rows": 1344
+        },
+        "hrc_robot_errors_hrv": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/hrc_robot_errors_hrv",
+          "source_url": "https://zenodo.org/records/24245472",
+          "doi": "10.5281/zenodo.24245472",
+          "disk": {
+            "bytes": 377393,
+            "mb": 0.377,
+            "gb": 0.0004,
+            "gib": 0.0004,
+            "files": 8,
+            "top_exts": [
+              [
+                ".py",
+                5
+              ],
+              [
+                ".xlsx",
+                2
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "files_list": [
+            "01_HRV_Data_Audit.py",
+            "03_HRV_Statistical_Analysis.py",
+            "04_Questionnaire_Statistical_Analysis.xlsx",
+            "Build_Master_Dataset.py",
+            "Build_Master_Dataset_Accuracy.py",
+            "Build_Master_Dataset_EX2.py",
+            "HRV_Master.xlsx",
+            "zenodo_record_24245472.json"
+          ]
+        },
+        "handover_sim": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/B_hri_handover_comanipulation/handover_sim",
+          "source_url": "https://github.com/NVlabs/handover-sim",
+          "disk": {
+            "bytes": 56472212,
+            "mb": 56.472,
+            "gb": 0.0565,
+            "gib": 0.0526,
+            "files": 81,
+            "top_exts": [
+              [
+                ".py",
+                27
+              ],
+              [
+                "<none>",
+                16
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".gif",
+                9
+              ],
+              [
+                ".sh",
+                5
+              ],
+              [
+                ".md",
+                3
+              ]
+            ]
+          }
+        }
+      },
+      "C_shared_space_social_proxemics": {
+        "thor_magni_v1_1": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/C_shared_space_social_proxemics/thor_magni_v1_1",
+          "source_url": "https://zenodo.org/records/10554472",
+          "doi": "10.5281/zenodo.10554472",
+          "disk": {
+            "bytes": 1112388690,
+            "mb": 1112.389,
+            "gb": 1.1124,
+            "gib": 1.036,
+            "files": 2,
+            "top_exts": [
+              [
+                ".zip",
+                1
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "archive_files": 178,
+          "scenario_csv_count": 52,
+          "raw_eyetracking_tsv_count": 104,
+          "uncompressed_gb": 4.766,
+          "scenarios": {
+            "Scenario_1": 16,
+            "Scenario_2": 8,
+            "Scenario_3": 16,
+            "Scenario_4": 8,
+            "Scenario_5": 4
+          },
+          "total_qtm_frames_100hz": 1266060,
+          "total_recording_hours": 3.52,
+          "runs_with_darko_mobile_robot": 52,
+          "body_role_occurrences": {
+            "Visitors-Alone": 98,
+            "Visitors-Group 2": 86,
+            "Visitors-Group 3": 42,
+            "Visitors-Alone HRI": 32,
+            "Obstacle": 24,
+            "Carrier-Bucket": 24,
+            "Carrier- Large Object Follower": 24,
+            "Carrier-Box": 24,
+            "Carrier- Large Object Leader": 24,
+            "Carried": 24,
+            "Differential-Teleoperated": 8,
+            "Omnidirectional-Teleoperated": 8,
+            "Differential-Autonomous HRI Multimodal": 8,
+            "Differential-Autonomous HRI Verbal*": 4
+          },
+          "eyetracking_devices_runs": {
+            "TOBII2": 52,
+            "TOBII3": 52,
+            "PUPIL": 35
+          },
+          "total_eyetracking_frames": 5061439,
+          "numeric_kinematics_sampled_runs": 15,
+          "speed_by_role": {
+            "Visitors-Group 2": {
+              "mean_m_s": 0.856,
+              "p95_m_s": 1.509,
+              "moving_frac_gt_0p2ms": 0.81
+            },
+            "Visitors-Alone": {
+              "mean_m_s": 0.927,
+              "p95_m_s": 1.59,
+              "moving_frac_gt_0p2ms": 0.837
+            },
+            "Visitors-Group 3": {
+              "mean_m_s": 0.915,
+              "p95_m_s": 1.471,
+              "moving_frac_gt_0p2ms": 0.873
+            },
+            "Obstacle": {
+              "mean_m_s": 0.002,
+              "p95_m_s": 0.005,
+              "moving_frac_gt_0p2ms": 0.001
+            },
+            "Carrier-Bucket": {
+              "mean_m_s": 1.239,
+              "p95_m_s": 1.671,
+              "moving_frac_gt_0p2ms": 0.971
+            },
+            "Carrier- Large Object Follower": {
+              "mean_m_s": 0.76,
+              "p95_m_s": 1.468,
+              "moving_frac_gt_0p2ms": 0.758
+            },
+            "Carrier-Box": {
+              "mean_m_s": 1.224,
+              "p95_m_s": 1.641,
+              "moving_frac_gt_0p2ms": 0.965
+            },
+            "Carrier- Large Object Leader": {
+              "mean_m_s": 0.758,
+              "p95_m_s": 1.482,
+              "moving_frac_gt_0p2ms": 0.759
+            },
+            "Carried": {
+              "mean_m_s": 0.464,
+              "p95_m_s": 1.317,
+              "moving_frac_gt_0p2ms": 0.453
+            },
+            "Differential-Teleoperated": {
+              "mean_m_s": 0.333,
+              "p95_m_s": 0.598,
+              "moving_frac_gt_0p2ms": 0.768
+            },
+            "Omnidirectional-Teleoperated": {
+              "mean_m_s": 0.24,
+              "p95_m_s": 0.474,
+              "moving_frac_gt_0p2ms": 0.557
+            },
+            "Differential-Autonomous HRI Verbal*": {
+              "mean_m_s": 0.188,
+              "p95_m_s": 0.562,
+              "moving_frac_gt_0p2ms": 0.454
+            },
+            "Visitors-Alone HRI": {
+              "mean_m_s": 0.653,
+              "p95_m_s": 1.37,
+              "moving_frac_gt_0p2ms": 0.769
+            },
+            "Differential-Autonomous HRI Multimodal": {
+              "mean_m_s": 0.171,
+              "p95_m_s": 0.363,
+              "moving_frac_gt_0p2ms": 0.417
+            }
+          },
+          "human_robot_proxemics_m": {
+            "n_human_robot_tracks": 105,
+            "min_dist_mean_m": 0.97,
+            "min_dist_p05_m": 0.504,
+            "min_dist_global_m": 0.203,
+            "p05_dist_mean_m": 1.744,
+            "median_dist_mean_m": 4.85
+          },
+          "inter_human_min_dist_m": {
+            "n_pairs": 353,
+            "mean_min_m": 0.678,
+            "p05_min_m": 0.323
+          }
+        },
+        "thor_eyetracking": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/C_shared_space_social_proxemics/thor_eyetracking",
+          "source_url": "https://zenodo.org/records/3460326",
+          "doi": "10.5281/zenodo.3460326",
+          "disk": {
+            "bytes": 135171130,
+            "mb": 135.171,
+            "gb": 0.1352,
+            "gib": 0.1259,
+            "files": 5,
+            "top_exts": [
+              [
+                ".mat",
+                4
+              ],
+              [
+                ".json",
+                1
+              ]
+            ]
+          },
+          "mat_files": [
+            "Ex_1_run_2.mat",
+            "Synchronized_Qualisys_Tobii.mat",
+            "THORDatasetRecording011Filtered20190918.mat",
+            "THORDatasetRecording012Filtered20190918.mat"
+          ]
+        },
+        "thor_magni_tools": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/C_shared_space_social_proxemics/thor_magni_tools",
+          "source_url": "https://github.com/tmralmeida/thor-magni-tools",
+          "disk": {
+            "bytes": 124901788,
+            "mb": 124.902,
+            "gb": 0.1249,
+            "gib": 0.1163,
+            "files": 80,
+            "top_exts": [
+              [
+                ".py",
+                37
+              ],
+              [
+                "<none>",
+                15
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".ipynb",
+                6
+              ],
+              [
+                ".md",
+                1
+              ],
+              [
+                ".yml",
+                1
+              ]
+            ]
+          }
+        },
+        "scand_subset": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/C_shared_space_social_proxemics/scand_subset",
+          "source_url": "https://huggingface.co/datasets/franciszzj/SCAND",
+          "dataverse_doi": "10.18738/T8/0PRYRH",
+          "disk": {
+            "bytes": 33812914,
+            "mb": 33.813,
+            "gb": 0.0338,
+            "gib": 0.0315,
+            "files": 23,
+            "top_exts": [
+              [
+                ".metadata",
+                7
+              ],
+              [
+                ".lock",
+                7
+              ],
+              [
+                ".png",
+                3
+              ],
+              [
+                ".mp4",
+                2
+              ],
+              [
+                ".py",
+                1
+              ],
+              [
+                ".pdf",
+                1
+              ]
+            ]
+          },
+          "sample_videos": [
+            "A_Jackal_GDC_GDC_Fri_Oct_29_11.mp4",
+            "A_Jackal_GDC_SAC_Fri_Oct_29_13.mp4"
+          ]
+        },
+        "musohu_toolkit": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/C_shared_space_social_proxemics/musohu_toolkit",
+          "source_url": "https://github.com/RobotiXX/MuSoHu-data-collection",
+          "disk": {
+            "bytes": 81066153,
+            "mb": 81.066,
+            "gb": 0.0811,
+            "gib": 0.0755,
+            "files": 3401,
+            "top_exts": [
+              [
+                ".make",
+                1255
+              ],
+              [
+                ".cmake",
+                1179
+              ],
+              [
+                ".internal",
+                281
+              ],
+              [
+                ".py",
+                104
+              ],
+              [
+                ".h",
+                64
+              ],
+              [
+                "<none>",
+                63
+              ]
+            ]
+          }
+        }
+      },
+      "D_force_tactile_h2r_demos": {
+        "freetacman": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/D_force_tactile_h2r_demos/freetacman",
+          "source_url": "https://huggingface.co/datasets/OpenDriveLab/FreeTacMan",
+          "code_url": "https://github.com/OpenDriveLab/FreeTacMan",
+          "disk": {
+            "bytes": 94207382,
+            "mb": 94.207,
+            "gb": 0.0942,
+            "gib": 0.0877,
+            "files": 631,
+            "top_exts": [
+              [
+                ".csv",
+                400
+              ],
+              [
+                ".py",
+                113
+              ],
+              [
+                ".lock",
+                21
+              ],
+              [
+                ".metadata",
+                20
+              ],
+              [
+                ".mp4",
+                18
+              ],
+              [
+                "<none>",
+                15
+              ]
+            ]
+          },
+          "downloaded_tasks": 10,
+          "total_csv_trajectories": 400,
+          "total_frames": 123600,
+          "sample_multiview_mp4s": 18,
+          "unit_heterogeneity_finding": "FragileCup stores TCP_pos & gripper_distance in meters, whereas the other 9 sampled tasks store them in millimeters (1000x scale jump if pooled raw).",
+          "by_task": {
+            "DensePacking": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 8.75,
+              "normalized_tcp_speed_m_s_mean": 0.0964,
+              "normalized_tcp_speed_m_s_p95": 0.2113,
+              "normalized_gripper_mm_range": [
+                21.7,
+                92.8
+              ]
+            },
+            "FeelWeight": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 9.2,
+              "normalized_tcp_speed_m_s_mean": 0.0949,
+              "normalized_tcp_speed_m_s_p95": 0.2142,
+              "normalized_gripper_mm_range": [
+                21.8,
+                98.5
+              ]
+            },
+            "FragileCup": {
+              "raw_position_unit": "m",
+              "episodes": 40,
+              "frames": 12000,
+              "mean_duration_s": 9.98,
+              "normalized_tcp_speed_m_s_mean": 0.0615,
+              "normalized_tcp_speed_m_s_p95": 0.1248,
+              "normalized_gripper_mm_range": [
+                18.8,
+                85.4
+              ]
+            },
+            "Mount": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 10.03,
+              "normalized_tcp_speed_m_s_mean": 0.0844,
+              "normalized_tcp_speed_m_s_p95": 0.2203,
+              "normalized_gripper_mm_range": [
+                21.3,
+                92.0
+              ]
+            },
+            "PullDrawer": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 12000,
+              "mean_duration_s": 11.92,
+              "normalized_tcp_speed_m_s_mean": 0.0848,
+              "normalized_tcp_speed_m_s_p95": 0.173,
+              "normalized_gripper_mm_range": [
+                21.1,
+                87.6
+              ]
+            },
+            "ScrewInTheBulb": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 8.54,
+              "normalized_tcp_speed_m_s_mean": 0.1073,
+              "normalized_tcp_speed_m_s_p95": 0.2534,
+              "normalized_gripper_mm_range": [
+                47.0,
+                101.0
+              ]
+            },
+            "Slot": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 9.33,
+              "normalized_tcp_speed_m_s_mean": 0.0933,
+              "normalized_tcp_speed_m_s_p95": 0.2486,
+              "normalized_gripper_mm_range": [
+                21.1,
+                75.0
+              ]
+            },
+            "TransferEgg": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 18000,
+              "mean_duration_s": 17.13,
+              "normalized_tcp_speed_m_s_mean": 0.0523,
+              "normalized_tcp_speed_m_s_p95": 0.1315,
+              "normalized_gripper_mm_range": [
+                21.8,
+                92.7
+              ]
+            },
+            "UnscrewLightBulb": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 24000,
+              "mean_duration_s": 23.12,
+              "normalized_tcp_speed_m_s_mean": 0.0374,
+              "normalized_tcp_speed_m_s_p95": 0.104,
+              "normalized_gripper_mm_range": [
+                21.8,
+                91.6
+              ]
+            },
+            "UsbPlug": {
+              "raw_position_unit": "mm",
+              "episodes": 40,
+              "frames": 9600,
+              "mean_duration_s": 9.34,
+              "normalized_tcp_speed_m_s_mean": 0.0863,
+              "normalized_tcp_speed_m_s_p95": 0.2071,
+              "normalized_gripper_mm_range": [
+                20.9,
+                94.0
+              ]
+            }
+          }
+        },
+        "manipforce": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/D_force_tactile_h2r_demos/manipforce",
+          "source_url": "https://huggingface.co/datasets/real-stanford/manipforce",
+          "code_url": "https://github.com/gist-ailab/ManipForce",
+          "disk": {
+            "bytes": 1607532,
+            "mb": 1.608,
+            "gb": 0.0016,
+            "gib": 0.0015,
+            "files": 181,
+            "top_exts": [
+              [
+                ".py",
+                132
+              ],
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".yaml",
+                4
+              ],
+              [
+                ".json",
+                3
+              ],
+              [
+                ".md",
+                2
+              ]
+            ]
+          },
+          "remote_archive_sizes_gb": {
+            "Box_flipping.zip": 21.61,
+            "Gear_assembly.zip": 29.27,
+            "Open_lid.zip": 40.8,
+            "Battery_disassembly.zip": 42.75,
+            "LAN_insertion.zip": 44.57,
+            "Battery_Insertion.zip": 46.92
+          },
+          "download_policy_note": "Each individual task Zarr archive exceeds the 15 GB local curation cap (21.6-46.9 GB each); code & official schema mirrored locally."
+        },
+        "foar_code": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/D_force_tactile_h2r_demos/foar_code",
+          "source_url": "https://github.com/Alan-Heoooh/FoAR",
+          "disk": {
+            "bytes": 10078875,
+            "mb": 10.079,
+            "gb": 0.0101,
+            "gib": 0.0094,
+            "files": 75,
+            "top_exts": [
+              [
+                ".py",
+                37
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                "<none>",
+                13
+              ],
+              [
+                ".md",
+                4
+              ],
+              [
+                ".sh",
+                2
+              ],
+              [
+                ".txt",
+                1
+              ]
+            ]
+          }
+        },
+        "rh20t_api": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/D_force_tactile_h2r_demos/rh20t_api",
+          "source_url": "https://github.com/rh20t/rh20t_api",
+          "project_url": "https://rh20t.github.io/",
+          "disk": {
+            "bytes": 45902665,
+            "mb": 45.903,
+            "gb": 0.0459,
+            "gib": 0.0428,
+            "files": 154,
+            "top_exts": [
+              [
+                ".obj",
+                42
+              ],
+              [
+                ".py",
+                17
+              ],
+              [
+                ".mtl",
+                17
+              ],
+              [
+                "<none>",
+                16
+              ],
+              [
+                ".stl",
+                15
+              ],
+              [
+                ".sample",
+                14
+              ]
+            ]
+          }
+        },
+        "agibot_world_code": {
+          "path": "<DATA_ROOT>/hrc_collaboration_datasets/D_force_tactile_h2r_demos/agibot_world_code",
+          "source_url": "https://github.com/OpenDriveLab/AgiBot-World",
+          "hf_gated_repos": [
+            "agibot-world/AgiBotWorld-Alpha",
+            "agibot-world/AgiBotWorld-Beta"
+          ],
+          "disk": {
+            "bytes": 69480031,
+            "mb": 69.48,
+            "gb": 0.0695,
+            "gib": 0.0647,
+            "files": 96,
+            "top_exts": [
+              [
+                ".py",
+                44
+              ],
+              [
+                "<none>",
+                14
+              ],
+              [
+                ".sample",
+                14
+              ],
+              [
+                ".gif",
+                7
+              ],
+              [
+                ".md",
+                4
+              ],
+              [
+                ".sh",
+                3
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "gated_or_oversized_registry": [
+      {
+        "name": "CHI3D (Full MoCap/RGB)",
+        "category": "A",
+        "portal": "https://ci3d.imar.ro/download",
+        "reason": "Requires registration/login (gate respected); toolkit mirrored locally."
+      },
+      {
+        "name": "EgoHumans (Full ~550 GB)",
+        "category": "A",
+        "portal": "https://github.com/rawalkhirodkar/egohumans",
+        "reason": "550 GB Google Drive archive exceeds 15 GB cap."
+      },
+      {
+        "name": "CORE4D-Real (Full 1.18 TB)",
+        "category": "A",
+        "portal": "https://huggingface.co/datasets/leolyliu/CORE4D",
+        "reason": "Single motion zips are 8.0-34.2 GB; downloaded all 1,041 action labels, 57 3D meshes, camera calibration & toolkit."
+      },
+      {
+        "name": "MH2HO (Full 58.7 GB RGB-D+MoCap)",
+        "category": "A",
+        "portal": "https://zenodo.org/records/7895500",
+        "reason": "Per-pair zips are 3.1-6.1 GB; downloaded ReadMe & 24-participant anthropometry table."
+      },
+      {
+        "name": "Travor278/whoego-realdata",
+        "category": "A",
+        "portal": "https://huggingface.co/datasets/Travor278/whoego-realdata",
+        "reason": "Manually gated HF dataset (gate respected)."
+      },
+      {
+        "name": "Hoi! (ETHZ arXiv:2512.04884)",
+        "category": "D",
+        "portal": "https://hoi-dataset.ethz.ch/",
+        "reason": "381 articulated objects x 4 embodiments (incl. DIGIT tactile + force Hoi! gripper); recorded official portal."
+      },
+      {
+        "name": "RoboMIND (100k+ demos)",
+        "category": "D",
+        "portal": "https://huggingface.co/datasets/x-humanoid-robomind/RoboMIND",
+        "reason": "Auto-gated HF dataset requiring HF agreement/token (gate respected)."
+      },
+      {
+        "name": "AgiBot-World Alpha/Beta",
+        "category": "D",
+        "portal": "https://huggingface.co/agibot-world",
+        "reason": "Auto-gated HF dataset requiring HF agreement/token (gate respected); official code mirrored locally."
+      },
+      {
+        "name": "ManipForce Zarr Archives (226 GB)",
+        "category": "D",
+        "portal": "https://huggingface.co/datasets/real-stanford/manipforce",
+        "reason": "Each task zip is 21.6-46.9 GB (>15 GB cap); code & HF schema mirrored locally."
+      }
+    ]
+  },
+  "modality_coverage_matrix": [
+    {
+      "dataset": "rpwang_bimanual_insert_force_full (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": true,
+      "tactile": true,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(insert_ok)"
+    },
+    {
+      "dataset": "reassemble_official_multimodal (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": true,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(contact_phase)"
+    },
+    {
+      "dataset": "aloha_tactile_unscrew_official (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": true,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "furniturebench_round_table_intervention (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(teleop_intv)"
+    },
+    {
+      "dataset": "contactworld_insertion_{peg,usb} (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": true,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "assembly101 + ikea_asm annotations (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": "meta_only",
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": false,
+      "norm_fault_hcc": "partial(mistakes_a101)"
+    },
+    {
+      "dataset": "SMPL-X v1.0 Parametric Models (local)",
+      "group": "Existing-Local",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "CORE4D (Cat-A)",
+      "group": "New-CatA",
+      "rgb_rgbd": "upstream",
+      "pose3d_smplx": "upstream(SMPLX+obj)",
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": true,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "Harmony4D (Cat-A)",
+      "group": "New-CatA",
+      "rgb_rgbd": "upstream",
+      "pose3d_smplx": "upstream",
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": true,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "MH2HO Sequential Handovers (Cat-A)",
+      "group": "New-CatA",
+      "rgb_rgbd": "upstream",
+      "pose3d_smplx": "upstream(120Hz)",
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": true,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "KTH-RPL Handovers Pair1+2 (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": true,
+      "tactile": false,
+      "gaze_head": true,
+      "multi_human": true,
+      "copresent_robot": false,
+      "norm_fault_hcc": "partial(vis_impair)"
+    },
+    {
+      "dataset": "COMFI Industrial HRC (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": "upstream",
+      "pose3d_smplx": "upstream+URDF",
+      "wrench_6dof_ft": true,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "Dynamic Handover Dataset (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": true,
+      "multi_human": true,
+      "copresent_robot": "partial(R2H_sim)",
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "FORCE Dataset 3DV (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": "partial(load_kg)",
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "Cini et al. SciRobotics 2021 (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": true,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(signal_timing)"
+    },
+    {
+      "dataset": "KUKA LWR4+ Collisions vs Contacts (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": true,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(cls_vs_ctc)"
+    },
+    {
+      "dataset": "BIRL iProMP Baxter Handover (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": "partial(joint+EMG)",
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "pHRI Force Myography (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": true,
+      "tactile": "partial(FMG_band)",
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "HRC Robot Errors HRV (Cat-B)",
+      "group": "New-CatB",
+      "rgb_rgbd": false,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(error+HRV)"
+    },
+    {
+      "dataset": "THÖR-MAGNI v1.1 (Cat-C)",
+      "group": "New-CatC",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": true,
+      "multi_human": true,
+      "copresent_robot": true,
+      "norm_fault_hcc": "partial(roles)"
+    },
+    {
+      "dataset": "THÖR Eye-Tracking (Cat-C)",
+      "group": "New-CatC",
+      "rgb_rgbd": false,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": true,
+      "multi_human": true,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "SCAND Subset (Cat-C)",
+      "group": "New-CatC",
+      "rgb_rgbd": true,
+      "pose3d_smplx": false,
+      "wrench_6dof_ft": false,
+      "tactile": false,
+      "gaze_head": false,
+      "multi_human": true,
+      "copresent_robot": true,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "FreeTacMan 10-Task Subset (Cat-D)",
+      "group": "New-CatD",
+      "rgb_rgbd": true,
+      "pose3d_smplx": "partial(6D_TCP)",
+      "wrench_6dof_ft": false,
+      "tactile": true,
+      "gaze_head": false,
+      "multi_human": false,
+      "copresent_robot": false,
+      "norm_fault_hcc": false
+    },
+    {
+      "dataset": "CoCommit-Bench & SymbioHRC (OURS Target)",
+      "group": "Proposed-Original",
+      "rgb_rgbd": true,
+      "pose3d_smplx": true,
+      "wrench_6dof_ft": true,
+      "tactile": true,
+      "gaze_head": true,
+      "multi_human": true,
+      "copresent_robot": true,
+      "norm_fault_hcc": true
+    }
+  ]
+}
